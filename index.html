@@ -1,27 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>dinoedits | Video editing that earns the watch</title>
-<link rel="icon" type="image/png" href="logo.png?v=3">
-<link rel="apple-touch-icon" href="logo.png?v=3">
-<meta name="description" content="dinoedits is a video editor specialising in short-form for creators and brands — plus YouTube and brand films, cut to keep people watching. Book a call." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dinoedits | Short-form video editor for creators and brands</title>
+<meta name="description" content="Dino edits short-form video for creators and brands: Reels, TikTok and Shorts, plus YouTube and brand films. Watch the showreel and send a message for a quote.">
+<link rel="canonical" href="https://dinoedits.com/">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dinoedits">
+<meta property="og:url" content="https://dinoedits.com/">
+<meta property="og:title" content="dinoedits | Short-form video editor">
+<meta property="og:description" content="Edits that earn the watch. Reels, TikTok and Shorts, plus YouTube and brand films.">
+<meta property="og:image" content="https://dinoedits.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dinoedits: Edits that earn the watch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"dinoedits","url":"https://dinoedits.com/","logo":"https://dinoedits.com/logo.png","email":"dino@dinoedits.com","description":"Short-form video editing for creators and brands, plus YouTube and brand films.","sameAs":["https://instagram.com/dino.render"]}
+</script>
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+// runs before first paint: remembers the language, and never breaks if storage is blocked
+(function(d){var l='';try{l=localStorage.getItem('dinoedits_lang')}catch(e){}
+d.dataset.lang=(l==='hr'||l==='en')?l:'';d.classList.add('js')})(document.documentElement);
+</script>
 
-<!-- ====================================================================
-     dinoedits — "The Cutting Room"
-     Single-file site. No build step. Edit the marked spots:
-       1. SHOWREEL  -> search "REPLACE: SHOWREEL"
-       2. GALLERY   -> search "REPLACE: GALLERY IMAGE"
-       3. CONTACT   -> search "REPLACE: EMAIL"
-     Instagram is already set to dino.render.
-===================================================================== -->
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
+<!-- Translations: English is the text in the page, Croatian sits next to it in data-hr. -->
 <style>
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/space-mono-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/space-mono-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 :root{
   --ink:#0E0D0B;          /* warm near-black */
   --ink-2:#16140F;        /* raised panel    */
@@ -37,7 +56,7 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{
   background:var(--ink);
   color:var(--paper);
@@ -45,317 +64,306 @@ body{
   font-size:16px;
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
 }
 ::selection{background:var(--ember);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
 
 /* Film grain overlay */
 body::after{
   content:"";
   position:fixed;inset:0;z-index:9999;pointer-events:none;
-  opacity:.045;mix-blend-mode:overlay;
+  opacity:.045;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--ember);color:var(--ink);padding:10px 16px;border-radius:8px}
+.skip:focus{top:12px}
 
 /* timecode label */
 .tc{
   font-family:var(--mono);font-size:12px;letter-spacing:.08em;
   color:var(--ember);text-transform:uppercase;
-  display:inline-flex;align-items:center;gap:8px;
+  display:flex;align-items:center;gap:8px;margin-bottom:20px;
 }
-.tc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember-2);
-  box-shadow:0 0 0 0 rgba(224,98,58,.6);animation:rec 2s infinite}
+.tc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember-2);animation:rec 2s infinite}
 @keyframes rec{0%{box-shadow:0 0 0 0 rgba(224,98,58,.5)}70%{box-shadow:0 0 0 7px rgba(224,98,58,0)}100%{box-shadow:0 0 0 0 rgba(224,98,58,0)}}
 
 /* ---------- NAV ---------- */
-header{position:sticky;top:0;z-index:100;
-  backdrop-filter:blur(10px);
-  background:linear-gradient(var(--ink),rgba(14,13,11,.72));
-  border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:23px;font-weight:600;letter-spacing:-.01em}
-.logo-mark{width:30px;height:30px;border-radius:50%;display:block;flex:0 0 auto}
-.logo span{color:var(--ember)}
-.nav-links{display:flex;gap:34px;align-items:center}
+header{position:sticky;top:0;z-index:100;background:rgba(14,13,11,.94);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:inline-flex;align-items:center;gap:10px;margin-right:auto;font-family:var(--serif);font-size:23px;font-weight:600;letter-spacing:-.01em}
+.logo i{font-style:normal;color:var(--ember)}
+.nav-links{display:flex;gap:30px;align-items:center}
 .nav-links a{font-size:14.5px;color:var(--muted);transition:color .2s}
 .nav-links a:hover{color:var(--paper)}
-.nav-links a.btn-primary{color:var(--ink)}
-.nav-links a.btn-primary:hover{color:var(--ink)}
 .btn{
-  font-family:var(--sans);font-size:14.5px;font-weight:500;
-  display:inline-flex;align-items:center;gap:9px;
-  padding:11px 20px;border-radius:100px;cursor:pointer;border:1px solid transparent;
-  transition:transform .15s,background .2s,color .2s;
+  font-size:14.5px;font-weight:500;line-height:1.5;white-space:nowrap;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:11px 20px;border-radius:100px;border:1px solid transparent;
+  transition:transform .15s,background .2s,border-color .2s;
 }
+.btn:focus-visible{border-radius:100px}
 .btn-primary{background:var(--ember);color:var(--ink)}
 .btn-primary:hover{transform:translateY(-1px);background:var(--paper)}
-.btn-ghost{border-color:var(--line);color:var(--paper)}
+.btn-ghost{border-color:rgba(244,239,230,.3);color:var(--paper)}
 .btn-ghost:hover{border-color:var(--paper)}
-.menu-btn{display:none;background:none;border:0;color:var(--paper);font-size:24px;cursor:pointer}
+.menu-btn{display:none;width:44px;height:44px;margin-right:-12px;font-size:24px;line-height:1}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:100px;overflow:hidden}
+.lang button{font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:7px 13px;color:var(--muted);transition:.2s}
+.lang button:hover{color:var(--paper)}
+.lang button.on{background:var(--paper);color:var(--ink)}
+.lang button:focus-visible{outline-offset:-3px;border-radius:100px}
 
 /* ---------- HERO ---------- */
-.hero{padding:clamp(46px,8vw,92px) 0 clamp(40px,6vw,70px)}
+.hero{padding:clamp(46px,7vw,84px) 0 clamp(40px,6vw,70px)}
 .hero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
-.hero h1{
+h1{
   font-family:var(--serif);font-weight:500;
-  font-size:clamp(40px,7.2vw,88px);line-height:.98;letter-spacing:-.02em;
-  max-width:14ch;
+  font-size:clamp(40px,7.2vw,88px);line-height:1;letter-spacing:-.02em;
+  max-width:14ch;text-wrap:balance;
 }
-.hero h1 em{font-style:italic;color:var(--ember)}
-.hero-lede{max-width:38ch;color:var(--muted);font-size:clamp(15px,1.4vw,18px)}
-.hero-lede strong{color:var(--paper);font-weight:500}
+h1 em,blockquote em{font-style:italic;color:var(--ember)}
+.hero-lede{max-width:38ch;color:var(--muted);font-size:clamp(16px,1.4vw,18px)}
+.hero-lede strong{color:var(--paper);font-weight:500;white-space:nowrap}
+@media(min-width:1001px){.hero-top{flex-wrap:nowrap}.hero-lede{flex:0 1 380px;padding-bottom:8px}}
 
 /* showreel film gate */
-.reel{position:relative;margin-top:8px;border-radius:14px;overflow:hidden;
-  border:1px solid var(--line);
-  background:
-    radial-gradient(120% 140% at 30% 0%,#241f17 0%,#100e0a 55%,#0b0a07 100%);
-  aspect-ratio:16/9;display:grid;place-items:center;cursor:pointer}
-.reel video,.reel iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-.reel::before{ /* sprocket bars */
-  content:"";position:absolute;left:0;right:0;top:0;height:14px;
-  background:repeating-linear-gradient(90deg,transparent 0 18px,rgba(0,0,0,.55) 18px 30px);
-  box-shadow:0 calc(100% - 14px) 0 rgba(0,0,0,.0);opacity:.5}
-.reel .gate-foot{position:absolute;left:0;right:0;bottom:0;height:14px;
-  background:repeating-linear-gradient(90deg,transparent 0 18px,rgba(0,0,0,.55) 18px 30px);opacity:.5}
-.play{position:relative;z-index:3;width:84px;height:84px;border-radius:50%;
-  background:var(--ember);display:grid;place-items:center;
-  transition:transform .2s;box-shadow:0 18px 50px rgba(233,162,59,.28)}
-.reel:hover .play{transform:scale(1.07)}
-.play::after{content:"";margin-left:5px;border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent var(--ink)}
-.reel-meta{position:absolute;z-index:3;left:18px;bottom:22px;font-family:var(--mono);font-size:12px;color:var(--paper);letter-spacing:.06em}
-.reel-meta .dim{color:var(--muted)}
-.reel-tag{position:absolute;z-index:3;right:18px;top:24px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--paper);border:1px solid var(--line);padding:5px 10px;border-radius:6px;background:rgba(0,0,0,.25)}
+.reel{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0b0a07;aspect-ratio:16/9}
+.reel iframe,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.reel button{position:absolute;inset:0;width:100%;height:100%;text-align:left}
+.reel button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,7,5,.75))}
+.reel button:focus-visible{outline-offset:-4px;border-radius:14px}
+.play{position:absolute;z-index:2;left:clamp(12px,2.4vw,28px);bottom:clamp(12px,2.4vw,28px);
+  display:flex;align-items:center;gap:12px;padding:clamp(10px,1.3vw,15px) clamp(16px,2vw,26px);border-radius:100px;
+  background:var(--ember);color:var(--ink);font-weight:600;font-size:clamp(14px,1.4vw,17px);transition:transform .2s,background .2s}
+.play::before{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--ink)}
+.reel button:hover .play{transform:scale(1.04);background:var(--paper)}
 
 /* marquee strip */
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--ink-2)}
-.strip-row{display:flex;gap:48px;white-space:nowrap;padding:16px 0;font-family:var(--mono);
+.strip-row{display:flex;width:max-content;padding:16px 0;white-space:nowrap;font-family:var(--mono);
   font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
-  animation:marq 28s linear infinite}
-.strip-row span{display:inline-flex;gap:48px}
-.strip-row b{color:var(--ember);font-weight:400}
-@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  animation:marq 36s linear infinite}
+.strip-row span{display:flex;justify-content:space-around;min-width:100vw}
+.strip-row span>*{padding:0 24px;font-weight:400}
+.strip-row b{color:var(--ember)}
+.strip:hover .strip-row{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
 
 /* ---------- SECTION SHELL ---------- */
-section{padding:clamp(64px,9vw,118px) 0}
-.eyebrow{margin-bottom:20px}
-.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
-.section-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,54px);line-height:1.02;letter-spacing:-.02em;max-width:18ch}
-.section-head p{max-width:34ch;color:var(--muted)}
+section{padding:clamp(56px,8vw,104px) 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,54px);line-height:1.06;letter-spacing:-.02em;max-width:18ch;text-wrap:balance}
+.section-head p{max-width:38ch;color:var(--muted)}
 
-/* ---------- GALLERY ---------- */
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
-.chip{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--muted);
-  border:1px solid var(--line);background:transparent;padding:8px 15px;border-radius:100px;cursor:pointer;transition:.2s}
-.chip:hover{color:var(--paper)}
-.chip.active{color:var(--ink);background:var(--paper);border-color:var(--paper)}
-.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
-figure.work{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);
-  background:#15130e;grid-column:span 6;aspect-ratio:16/10;cursor:pointer}
-figure.work.tall{grid-column:span 6;aspect-ratio:16/10}
-figure.work.big{grid-column:span 8;aspect-ratio:16/9}
-figure.work.small{grid-column:span 4;aspect-ratio:4/5}
-/* placeholder art until real thumbnails are dropped in */
-.work .ph{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s ease}
-figure.work:hover .ph{transform:scale(1.05)}
-.work .ph::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(8,7,5,.85) 100%)}
-.work figcaption{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;
-  display:flex;justify-content:space-between;align-items:flex-end;gap:12px;
-  transform:translateY(6px);opacity:.92;transition:.3s}
-figure.work:hover figcaption{transform:translateY(0);opacity:1}
-.work .ttl{font-family:var(--serif);font-size:21px;font-weight:500}
-.work .cat{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ember);text-transform:uppercase}
-.work .num{position:absolute;z-index:2;top:14px;left:16px;font-family:var(--mono);font-size:11px;color:var(--paper);opacity:.7}
-.work .cover{position:absolute;inset:0;z-index:5}
-.work .vplay{position:absolute;z-index:3;top:50%;left:50%;width:54px;height:54px;border-radius:50%;
-  background:rgba(14,13,11,.5);border:1px solid var(--line);backdrop-filter:blur(4px);
-  display:grid;place-items:center;opacity:0;transition:.3s;transform:translate(-50%,-50%) scale(.9)}
-figure.work:hover .vplay{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.work .vplay::after{content:"";margin-left:3px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--paper)}
-@media(min-width:861px){figure.work.center{grid-column:5 / span 4}}
+/* ---------- GALLERY ---------- centred flex, so any number of videos ends tidily */
+.gallery{--cols:4;--gap:18px;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap)}
+.work{position:relative;flex:0 0 calc((100% - (var(--cols) - 1)*var(--gap))/var(--cols));
+  aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#15130e;isolation:isolate}
+.work:focus-visible{border-radius:12px}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.work:hover img{transform:scale(1.04)}
+.work::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(8,7,5,.35),transparent 18%,transparent 60%,rgba(8,7,5,.92))}
+.work::after{content:"";position:absolute;inset:0;z-index:2;border:1px solid var(--line);border-radius:inherit}
+.work .ttl{position:absolute;z-index:2;left:14px;right:14px;bottom:14px;font-family:var(--serif);font-size:clamp(16px,1.5vw,19px);font-weight:500;line-height:1.2}
+.work .vplay{position:absolute;z-index:2;top:10px;right:10px;width:34px;height:34px;border-radius:50%;
+  background:rgba(14,13,11,.72);display:grid;place-items:center;transition:background .2s}
+.work .vplay::after{content:"";margin-left:2px;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent var(--paper)}
+.work:hover .vplay{background:var(--ember)}
+.work:hover .vplay::after{border-left-color:var(--ink)}
 
-/* in-page player modal */
-.modal{position:fixed;inset:0;z-index:1000;display:none;place-items:center;padding:24px;
-  background:rgba(8,7,5,.92);backdrop-filter:blur(10px);animation:fade .25s ease}
-.modal.open{display:grid}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal-player{position:relative;height:min(86vh,760px);aspect-ratio:9/16;max-width:94vw;
-  border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;
-  box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.modal-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.modal-close{position:absolute;top:18px;right:24px;z-index:2;background:none;border:0;
-  color:var(--paper);font-size:38px;line-height:1;cursor:pointer;opacity:.8;transition:opacity .2s}
-.modal-close:hover{opacity:1}
+/* in-page player */
+.modal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;
+  color:var(--paper);background:rgba(8,7,5,.94);place-items:center}
+.modal[open]{display:grid;animation:fade .2s ease}
+.modal::backdrop{background:transparent}
+@keyframes fade{from{opacity:0}}
+.modal-player{width:min(92vw,calc((100vh - 130px)*9/16),428px);width:min(92vw,calc((100dvh - 130px)*9/16),428px);
+  aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+.modal-player iframe{display:block;width:100%;height:100%;border:0}
+.modal-close{position:absolute;top:8px;right:12px;width:48px;height:48px;font-size:34px;line-height:1}
+.modal-close:hover{color:var(--ember)}
 
 /* ---------- SERVICES (editorial list, not a feature grid) ---------- */
 .svc{border-top:1px solid var(--line)}
-.svc-row{display:grid;grid-template-columns:64px 1.4fr 1fr auto;gap:24px;align-items:center;
-  padding:30px 6px;border-bottom:1px solid var(--line);transition:.25s}
-.svc-row:hover{background:var(--ink-2);padding-left:18px}
-.svc-row .idx{font-family:var(--mono);font-size:13px;color:var(--ember)}
-.svc-row h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:500}
+.svc-row{display:grid;grid-template-columns:40px 1.1fr 1.2fr 170px;gap:24px;align-items:center;
+  padding:30px 6px;border-bottom:1px solid var(--line);transition:background .25s}
+.svc-row:hover{background:var(--ink-2)}
+.idx{font-family:var(--mono);font-size:13px;color:var(--ember)}
+h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2}
+.svc-row h3{font-size:clamp(22px,2.6vw,30px)}
 .svc-row p{color:var(--muted);font-size:15px}
-.svc-row .price{font-family:var(--mono);font-size:14px;color:var(--ember);text-align:right;white-space:nowrap;transition:color .2s}
-.svc-row .price:hover{color:var(--paper)}
-.svc-row .price small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.price{font-family:var(--mono);font-size:14px;color:var(--ember);text-align:right;transition:color .2s}
+.price:hover{color:var(--paper)}
+.price small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
 
 /* ---------- PROCESS ---------- */
 .proc{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.proc .card{border:1px solid var(--line);border-radius:14px;padding:28px;background:var(--ink-2)}
-.proc .num{font-family:var(--mono);font-size:13px;color:var(--ember);margin-bottom:38px}
-.proc h3{font-family:var(--serif);font-size:24px;font-weight:500;margin-bottom:10px}
+.card{border:1px solid var(--line);border-radius:14px;padding:28px;background:var(--ink-2)}
+.proc .idx{margin-bottom:34px}
+.proc h3{margin-bottom:10px}
 .proc p{color:var(--muted);font-size:15px}
 
 /* ---------- ABOUT / QUOTE ---------- */
 .about{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.about blockquote{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.2vw,40px);line-height:1.18;letter-spacing:-.01em}
-.about blockquote em{color:var(--ember);font-style:italic}
-.about .sig{margin-top:26px;display:flex;align-items:center;gap:14px}
-.about .sig b{font-weight:600}
-.about .sig span{color:var(--muted);font-size:14px}
-.about-card{border:1px solid var(--line);border-radius:14px;padding:30px;background:var(--ink-2)}
-.about-card .stat{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
-.about-card .stat:last-child{border-bottom:0}
-.about-card .stat b{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--paper)}
-.about-card .stat span{color:var(--muted);align-self:center}
+blockquote{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.2vw,40px);line-height:1.2;letter-spacing:-.01em}
+.sig{margin-top:26px;color:var(--muted);font-size:15px}
+.sig b{color:var(--paper);font-weight:600}
+.stat{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+.stat:first-child{padding-top:0}
+.stat:last-child{border-bottom:0;padding-bottom:0}
+.stat dt{color:var(--muted)}
+.stat dd{font-family:var(--serif);font-size:24px;font-weight:500;white-space:nowrap}
 
 /* ---------- CTA / CONTACT ---------- */
-.cta{position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+.cta{border:1px solid var(--line);border-radius:20px;
   background:
    radial-gradient(120% 160% at 80% 0%,rgba(233,162,59,.16),transparent 55%),
    radial-gradient(120% 160% at 0% 100%,rgba(224,98,58,.14),transparent 55%),
    var(--ink-2);
-  padding:clamp(40px,6vw,76px);text-align:center}
-.cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,5.4vw,66px);line-height:1;letter-spacing:-.02em;margin-bottom:22px}
-.cta p{color:var(--muted);max-width:46ch;margin:0 auto 34px;font-size:clamp(15px,1.5vw,18px)}
+  padding:clamp(40px,6vw,76px) clamp(20px,5vw,76px);text-align:center}
+.cta .tc{justify-content:center}
+.cta h2{font-size:clamp(32px,5.4vw,66px);max-width:none;margin-bottom:22px}
+.cta p{color:var(--muted);max-width:46ch;margin:0 auto 34px;font-size:clamp(16px,1.5vw,18px)}
 .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn-lg{padding:16px 30px;font-size:16px}
-.cta .small{margin-top:26px;font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
-.cta .small a{color:var(--ember)}
+.mail{margin-top:26px;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;align-items:center;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.mail a{color:var(--ember);padding:8px 0}
+.mail button{padding:6px 12px;border:1px solid rgba(244,239,230,.3);border-radius:100px;font-size:12px}
+.mail button:hover{border-color:var(--paper);color:var(--paper)}
 
 /* ---------- FOOTER ---------- */
-footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60px,8vw,100px)}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:44px 0 48px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap}
 .foot .logo{font-size:20px}
-.foot-links{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 26px;font-size:14px;color:var(--muted)}
+.foot-links a{padding:10px 0}
 .foot-links a:hover{color:var(--paper)}
-.foot .copy{width:100%;border-top:1px solid var(--line);margin-top:28px;padding-top:24px;
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-family:var(--mono)}
+.copy{border-top:1px solid var(--line);margin-top:24px;padding-top:24px;
+  display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-family:var(--mono)}
 
-/* reveal */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
+/* reveal: only hides content when JS is there to show it again */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- LANGUAGE GATE ---------- */
+.lang-gate{display:none;position:fixed;inset:0;z-index:2000;place-items:center;padding:20px;text-align:center;
+  background:rgba(8,7,5,.5);-webkit-backdrop-filter:blur(16px) saturate(120%);backdrop-filter:blur(16px) saturate(120%)}
+.js[data-lang=""] .lang-gate{display:grid}
+.js[data-lang=""]{overflow:hidden}
+.lg-inner{width:min(390px,100%);padding:44px clamp(20px,6vw,38px);border-radius:22px;
+  background:rgba(20,18,14,.9);border:1px solid var(--line);box-shadow:0 30px 90px rgba(0,0,0,.55);
+  animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(8px)}}
+.lg-logo{font-family:var(--serif);font-size:38px;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin-bottom:14px}
+.lg-logo i{font-style:normal;color:var(--ember)}
+.lg-sub{font-family:var(--mono);font-size:13px;color:var(--muted);margin-bottom:28px}
+.lg-sub span{display:block}
+.lg-btns{display:flex;gap:12px}
+.lg-btns button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-size:15px;font-weight:500;padding:14px 12px;border-radius:100px;
+  border:1px solid rgba(244,239,230,.3);transition:transform .15s,border-color .2s}
+.lg-btns button:first-child{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+.lg-btns button:hover{transform:translateY(-2px)}
+.lg-btns button:focus-visible{border-radius:100px}
+.flag{width:22px;height:15px;border-radius:3px;flex:0 0 auto}
 
 /* ---------- RESPONSIVE ---------- */
-@media(max-width:860px){
-  .nav-links{display:none}
+@media(max-width:1000px){.gallery{--cols:3}}
+@media(max-width:900px){
+  nav{gap:12px;height:64px}
+  html{scroll-padding-top:64px}
+  .btn-nav{padding:9px 15px;font-size:14px}
   .menu-btn{display:block}
-  .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:18px;
-    background:var(--ink);border-bottom:1px solid var(--line);padding:24px clamp(20px,5vw,40px)}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px;
+    background:var(--ink);border-bottom:1px solid var(--line);padding:14px clamp(20px,5vw,40px) 24px}
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:18px;padding:9px 0;width:100%;color:var(--paper)}
+  .nav-links .lang{margin-top:12px}
+  .lang button{padding:12px 20px;font-size:13px}
   .about{grid-template-columns:1fr;gap:32px}
-  .proc{grid-template-columns:1fr}
-  .svc-row{grid-template-columns:40px 1fr;row-gap:6px}
-  .svc-row p{grid-column:2}
-  .svc-row .price{grid-column:2;text-align:left;margin-top:4px}
-  figure.work,figure.work.big,figure.work.small,figure.work.tall{grid-column:span 12}
+  .proc{grid-template-columns:1fr;gap:16px}
+  .proc .idx{margin-bottom:16px}
+  .svc-row{grid-template-columns:28px 1fr;gap:8px 12px;padding:26px 0}
+  .svc-row:hover{background:none}
+  .svc-row p,.svc-row .price{grid-column:2}
+  .price{text-align:left;padding:6px 0}
+  .section-head{margin-bottom:32px}
 }
-
-/* ---------- LANGUAGE GATE + TOGGLE ---------- */
-.lang-gate{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:24px;text-align:center;
-  background:rgba(8,7,5,.5);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%)}
-:root[data-lang="hr"] .lang-gate,:root[data-lang="en"] .lang-gate{display:none}
-.lg-inner{width:min(390px,90vw);padding:46px 38px;border-radius:22px;text-align:center;
-  background:rgba(20,18,14,.86);border:1px solid var(--line);box-shadow:0 30px 90px rgba(0,0,0,.55);
-  animation:pop .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes pop{from{opacity:0;transform:scale(.94) translateY(8px)}to{opacity:1;transform:none}}
-.lg-logo{font-family:var(--serif);font-size:38px;font-weight:600;letter-spacing:-.01em;margin-bottom:16px}
-.lg-logo span{color:var(--ember)}
-.lg-sub{font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:32px}
-.lg-btns{display:flex;gap:12px;justify-content:center;flex-wrap:nowrap}
-.lg-btns button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  font-family:var(--sans);font-size:15px;font-weight:500;padding:14px 12px;border-radius:100px;cursor:pointer;
-  border:1px solid var(--line);background:transparent;color:var(--paper);transition:transform .15s,background .2s,color .2s}
-.lg-btns button.hr{background:var(--ember);color:var(--ink);border-color:var(--ember)}
-.lg-btns button:hover{transform:translateY(-2px)}
-.lg-btns .flag{width:22px;height:15px;border-radius:3px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:100px;overflow:hidden}
-.lang button{font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:7px 13px;background:transparent;border:0;color:var(--muted);cursor:pointer;transition:.2s}
-.lang button.on{background:var(--paper);color:var(--ink)}
-.lang button:hover{color:var(--paper)}
-.lang button.on:hover{color:var(--ink)}
+@media(max-width:620px){
+  .gallery{--cols:2;--gap:12px}
+  .cta-actions .btn{width:100%}
+}
+@media(max-width:350px){.btn-nav{display:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-<script>document.documentElement.dataset.lang=localStorage.getItem('dinoedits_lang')||'';</script>
 
 <!-- ============ LANGUAGE GATE ============ -->
-<div class="lang-gate" id="langGate">
+<div class="lang-gate" id="langGate" role="dialog" aria-modal="true" aria-labelledby="lgSub">
   <div class="lg-inner">
-    <div class="lg-logo">dino<span>edits</span></div>
-    <div class="lg-sub">Odaberi jezik &nbsp;·&nbsp; Choose your language</div>
+    <div class="lg-logo">dino<i>edits</i></div>
+    <div class="lg-sub" id="lgSub"><span lang="hr">Odaberi jezik</span><span lang="en">Choose your language</span></div>
     <div class="lg-btns">
-      <button class="hr" data-l="hr"><svg class="flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#f0f0f0"/><rect width="30" height="6.67" fill="#d81e05"/><rect y="13.33" width="30" height="6.67" fill="#12127a"/><rect x="11" y="6" width="8" height="8" fill="#d81e05"/><rect x="11" y="6" width="8" height="8" fill="none" stroke="#12127a" stroke-width="0.7"/></svg>Hrvatski</button>
-      <button data-l="en"><svg class="flag" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg>English</button>
+      <button type="button" data-l="hr" lang="hr"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><path fill="#f0f0f0" d="M0 0h30v20H0z"/><path fill="#d81e05" d="M0 0h30v6.67H0z"/><path fill="#12127a" d="M0 13.33h30V20H0z"/><path fill="#fff" d="M11 5h8v9h-8z"/><path fill="#d81e05" d="M11 5h2v2.25h-2zm4 0h2v2.25h-2zm-2 2.25h2V9.5h-2zm4 0h2V9.5h-2zM11 9.5h2v2.25h-2zm4 0h2v2.25h-2zm-2 2.25h2V14h-2zm4 0h2V14h-2z"/></svg>Hrvatski</button>
+      <button type="button" data-l="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#012169" d="M0 0h60v30H0z"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg>English</button>
     </div>
   </div>
 </div>
 
+<div id="page">
+<a class="skip" href="#top" data-hr="Preskoči na sadržaj">Skip to content</a>
+
 <!-- ============ NAV ============ -->
 <header>
-  <div class="wrap">
-    <nav>
-      <a href="#top" class="logo"><img class="logo-mark" src="logo.png" alt="dinoedits logo" width="30" height="30">dino<span>edits</span></a>
-      <div class="nav-links" id="navlinks">
-        <a href="#work">Work</a>
-        <a href="#reel">Reel</a>
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#contact" class="btn btn-primary">Book a call</a>
-        <div class="lang" id="lang"><button data-l="hr">HR</button><button data-l="en">EN</button></div>
-      </div>
-      <button class="menu-btn" id="menubtn" aria-label="Menu">☰</button>
-    </nav>
-  </div>
+  <nav class="wrap">
+    <a href="#top" class="logo"><img src="favicon.png" alt="" width="30" height="30"><span>dino<i>edits</i></span></a>
+    <div class="nav-links" id="navlinks">
+      <a href="#work" data-hr="Radovi">Work</a>
+      <a href="#services" data-hr="Usluge">Services</a>
+      <a href="#process" data-hr="Proces">Process</a>
+      <a href="#contact" data-hr="Kontakt">Contact</a>
+      <div class="lang" role="group" aria-label="Language / Jezik"><button type="button" data-l="hr" aria-label="Hrvatski">HR</button><button type="button" data-l="en" aria-label="English">EN</button></div>
+    </div>
+    <a href="#contact" class="btn btn-primary btn-nav" data-hr="Dogovori poziv">Book a call</a>
+    <button type="button" class="menu-btn" id="menubtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </nav>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="reel">
   <div class="wrap">
     <div class="hero-top">
       <div>
-        <div class="tc eyebrow">REC · video editor for hire</div>
-        <h1>Edits that earn the <em>watch.</em></h1>
+        <div class="tc">REC · short-form video editor</div>
+        <h1 data-hr="Montaža koja <em>drži pažnju.</em>">Edits that earn the <em>watch.</em></h1>
       </div>
-      <p class="hero-lede">I'm Dino — a video editor specialising in <strong>short-form</strong>, plus YouTube and brand films, for people who'd rather create than sit in a timeline at 2am. Press play.</p>
+      <p class="hero-lede" data-hr="Ja sam Dino, video editor specijaliziran za <strong>short-form</strong>, uz YouTube i brand videe. Za ljude koji radije snimaju nego sjede u timelineu u 2 ujutro.">I'm Dino, a video editor specialising in <strong>short-form</strong>, plus YouTube and brand films. For people who'd rather create than sit in a timeline at 2am.</p>
     </div>
 
-    <!-- ===== REPLACE: SHOWREEL =====
-         To use your own reel, delete the placeholder block below and paste ONE of:
-         <video src="reel.mp4" controls poster="reel-cover.jpg"></video>
-         <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
-    -->
-    <div class="reel">
-      <iframe src="https://www.youtube.com/embed/DKD_qQZaQEk?rel=0&modestbranding=1"
-              title="dinoedits showreel"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
+    <!-- SHOWREEL: YouTube loads only after a click. Change data-yt and thumbs/showreel.webp to swap it. -->
+    <div class="reel" id="showreel" data-yt="DKD_qQZaQEk">
+      <button type="button"><img src="thumbs/showreel.webp" alt="" width="1280" height="720" fetchpriority="high"><span class="play" data-hr="Pusti showreel">Play showreel</span></button>
+      <noscript><iframe src="https://www.youtube-nocookie.com/embed/DKD_qQZaQEk" title="dinoedits showreel" allowfullscreen></iframe></noscript>
     </div>
   </div>
 </section>
 
 <!-- ============ MARQUEE ============ -->
 <div class="strip">
-  <div class="strip-row">
-    <span>Short-form <b>/</b> YouTube long-form <b>/</b> Brand films <b>/</b> Color grade <b>/</b> Sound design <b>/</b> Motion graphics <b>/</b> Subtitles <b>/</b>&nbsp;</span>
-    <span>Short-form <b>/</b> YouTube long-form <b>/</b> Brand films <b>/</b> Color grade <b>/</b> Sound design <b>/</b> Motion graphics <b>/</b> Subtitles <b>/</b>&nbsp;</span>
-  </div>
+  <div class="strip-row"><span><em style="font-style:normal">Short-form</em><b>/</b><em style="font-style:normal">YouTube long-form</em><b>/</b><em style="font-style:normal">Brand films</em><b>/</b><em style="font-style:normal">Color grade</em><b>/</b><em style="font-style:normal">Sound design</em><b>/</b><em style="font-style:normal">Motion graphics</em><b>/</b><em style="font-style:normal">Subtitles</em><b>/</b></span><span aria-hidden="true"><em style="font-style:normal">Short-form</em><b>/</b><em style="font-style:normal">YouTube long-form</em><b>/</b><em style="font-style:normal">Brand films</em><b>/</b><em style="font-style:normal">Color grade</em><b>/</b><em style="font-style:normal">Sound design</em><b>/</b><em style="font-style:normal">Motion graphics</em><b>/</b><em style="font-style:normal">Subtitles</em><b>/</b></span></div>
 </div>
 
 <!-- ============ WORK / GALLERY ============ -->
@@ -363,102 +371,75 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
   <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <div class="tc eyebrow">Selected work</div>
-        <h2>Recent edits.</h2>
+        <div class="tc" data-hr="Portfolio">Selected work</div>
+        <h2 data-hr="Nedavni radovi.">Recent edits.</h2>
       </div>
-      <p>Real projects, real retention. Click any frame to watch.</p>
+      <p data-hr="Radovi za klijente i vlastiti projekti. Klikni na bilo koji i pogledaj ga ovdje.">Client work and my own projects. Pick any one to watch it right here.</p>
     </div>
 
-    <!-- ===== GALLERY =====
-         Each frame links to a YouTube Short and uses its thumbnail automatically.
-         To swap a video: change BOTH the href (…/shorts/ID) and the thumbnail
-         url (img.youtube.com/vi/ID/hqdefault.jpg). Rename the <span class="ttl"> text freely.
-    -->
+    <!-- GALLERY: to add a video, copy one block, change the YouTube ID in href,
+         and save a 540x960 image as thumbs/THE_ID.webp -->
     <div class="gallery">
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/Dvvbg9_hPLo/hqdefault.jpg')"></div>
-        <span class="num">01</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 01</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/Dvvbg9_hPLo" target="_blank" rel="noopener" aria-label="Watch Edit 01"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/YA3mI5WZUuA/hqdefault.jpg')"></div>
-        <span class="num">02</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 02</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/YA3mI5WZUuA" target="_blank" rel="noopener" aria-label="Watch Edit 02"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/_tBPbz8iu1w/hqdefault.jpg')"></div>
-        <span class="num">03</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 03</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/_tBPbz8iu1w" target="_blank" rel="noopener" aria-label="Watch Edit 03"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/tQerQTge_NM/hqdefault.jpg')"></div>
-        <span class="num">04</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 04</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/tQerQTge_NM" target="_blank" rel="noopener" aria-label="Watch Edit 04"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/lc8FulmUH1E/hqdefault.jpg')"></div>
-        <span class="num">05</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 05</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/lc8FulmUH1E" target="_blank" rel="noopener" aria-label="Watch Edit 05"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/gEsdT_xA8rY/hqdefault.jpg')"></div>
-        <span class="num">06</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 06</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/gEsdT_xA8rY" target="_blank" rel="noopener" aria-label="Watch Edit 06"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/JgV3fBhUVD4/hqdefault.jpg')"></div>
-        <span class="num">07</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 07</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/JgV3fBhUVD4" target="_blank" rel="noopener" aria-label="Watch Edit 07"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/JtMWVcCQYZs/hqdefault.jpg')"></div>
-        <span class="num">08</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 08</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener" aria-label="Watch Edit 08"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/JQpktnxH5h4/hqdefault.jpg')"></div>
-        <span class="num">09</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 09</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/JQpktnxH5h4" target="_blank" rel="noopener" aria-label="Watch Edit 09"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/PPR-Gqudso0/hqdefault.jpg')"></div>
-        <span class="num">10</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 10</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/PPR-Gqudso0" target="_blank" rel="noopener" aria-label="Watch Edit 10"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/LeWdPIDwZ4Y/hqdefault.jpg')"></div>
-        <span class="num">11</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 11</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/LeWdPIDwZ4Y" target="_blank" rel="noopener" aria-label="Watch Edit 11"></a>
-      </figure>
-      <figure class="work small" data-cat="short">
-        <div class="ph" style="background-image:url('https://img.youtube.com/vi/cJv1lnUYUNU/hqdefault.jpg')"></div>
-        <span class="num">12</span>
-        <div class="vplay" aria-hidden="true"></div>
-        <figcaption><span class="ttl">Edit 12</span><span class="cat">YouTube Shorts</span></figcaption>
-        <a class="cover" href="https://youtube.com/shorts/cJv1lnUYUNU" target="_blank" rel="noopener" aria-label="Watch Edit 12"></a>
-      </figure>
+      <a class="work" href="https://youtube.com/shorts/Dvvbg9_hPLo" target="_blank" rel="noopener">
+        <img src="thumbs/Dvvbg9_hPLo.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Kako nastaju hookovi">How hooks are built</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/YA3mI5WZUuA" target="_blank" rel="noopener">
+        <img src="thumbs/YA3mI5WZUuA.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Softver za montažu">Editing software</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/_tBPbz8iu1w" target="_blank" rel="noopener">
+        <img src="thumbs/_tBPbz8iu1w.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Talking head s grafikama">Talking head with graphics</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/tQerQTge_NM" target="_blank" rel="noopener">
+        <img src="thumbs/tQerQTge_NM.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Bez junk volumena">No junk volume</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/lc8FulmUH1E" target="_blank" rel="noopener">
+        <img src="thumbs/lc8FulmUH1E.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Podcast, vježba">Podcast practice cut</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/gEsdT_xA8rY" target="_blank" rel="noopener">
+        <img src="thumbs/gEsdT_xA8rY.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Praćenje TDEE-a">Tracking your TDEE</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/JgV3fBhUVD4" target="_blank" rel="noopener">
+        <img src="thumbs/JgV3fBhUVD4.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Trening gluteusa">Glute training</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener">
+        <img src="thumbs/JtMWVcCQYZs.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Savjeti za čučanj">Squat tips</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/JQpktnxH5h4" target="_blank" rel="noopener">
+        <img src="thumbs/JQpktnxH5h4.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Brzi savjet">Quick tip</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/PPR-Gqudso0" target="_blank" rel="noopener">
+        <img src="thumbs/PPR-Gqudso0.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Zašto ne osjetimo gluteus">Why you don't feel your glutes</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/LeWdPIDwZ4Y" target="_blank" rel="noopener">
+        <img src="thumbs/LeWdPIDwZ4Y.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Peptidi">Peptides</span>
+      </a>
+      <a class="work" href="https://youtube.com/shorts/cJv1lnUYUNU" target="_blank" rel="noopener">
+        <img src="thumbs/cJv1lnUYUNU.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+        <span class="vplay" aria-hidden="true"></span>
+        <span class="ttl" data-hr="Nakon 30.">After 30</span>
+      </a>
     </div>
   </div>
 </section>
@@ -468,30 +449,30 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
   <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <div class="tc eyebrow">What I cut</div>
-        <h2>Pick the room, I'll handle the edit.</h2>
+        <div class="tc" data-hr="Što montiram">What I cut</div>
+        <h2 data-hr="Odaberi format, montažu prepusti meni.">Pick the format. I'll handle the edit.</h2>
       </div>
-      <p>Every project's different, so pricing is tailored to your footage, length and turnaround. DM me and I'll send a quote the same day.</p>
+      <p data-hr="Svaki projekt je drugačiji, pa cijena ovisi o materijalu, duljini i roku. Pošalji DM i javim ti se s ponudom, obično unutar jednog dana.">Every project is different, so the price depends on your footage, length and deadline. DM me and I'll reply with a quote, usually within a day.</p>
     </div>
 
     <div class="svc reveal">
       <div class="svc-row">
         <div class="idx">01</div>
         <h3>Short-form / Reels</h3>
-        <p>Hooks, captions, sound design and pacing built to survive the scroll. Vertical-native.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener">DM for price →<small>48h turnaround</small></a>
+        <p data-hr="Hookovi, titlovi, sound design i ritam za Reels, TikTok i Shorts. Montirano za okomiti ekran od prvog kadra.">Hooks, captions, sound design and pacing for Reels, TikTok and Shorts. Cut for a vertical screen from the first frame.</p>
+        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>rok 48 h</small>">DM for price →<small>48h turnaround</small></a>
       </div>
       <div class="svc-row">
         <div class="idx">02</div>
         <h3>YouTube long-form</h3>
-        <p>Story structure, B-roll, motion graphics and retention edits for 8–20 minute videos.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener">DM for price →<small>3–5 days</small></a>
+        <p data-hr="Struktura priče, B-roll, motion grafike i tempo koji zadržava gledatelja, za videe od 8 do 20 minuta.">Story structure, B-roll, motion graphics and retention edits for 8 to 20 minute videos.</p>
+        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>3 do 5 dana</small>">DM for price →<small>3 to 5 days</small></a>
       </div>
       <div class="svc-row">
         <div class="idx">03</div>
-        <h3>Brand & founder films</h3>
-        <p>Polished, cinematic cuts with grade and sound for sites, ads and launches.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener">DM for price →<small>scoped per project</small></a>
+        <h3 data-hr="Brand i founder videi">Brand &amp; founder films</h3>
+        <p data-hr="Filmska montaža s color gradeom i obradom zvuka, za web, oglase i lansiranja.">Polished, cinematic cuts with grade and sound for sites, ads and launches.</p>
+        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>rok po dogovoru</small>">DM for price →<small>scoped per project</small></a>
       </div>
     </div>
   </div>
@@ -502,15 +483,15 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
   <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <div class="tc eyebrow">How it runs</div>
-        <h2>Simple to work with. On time, every time.</h2>
+        <div class="tc" data-hr="Kako radimo">How it runs</div>
+        <h2 data-hr="Jednostavna suradnja. Uvijek na vrijeme.">Simple to work with. On time, every time.</h2>
       </div>
-      <p>No agency layers, no ghosting. You talk to the person doing the edit — me.</p>
+      <p data-hr="Bez agencije i posrednika. Razgovaraš izravno s osobom koja montira tvoj video.">No agency layers, no ghosting. You talk directly to the person cutting your video.</p>
     </div>
     <div class="proc">
-      <div class="card reveal"><div class="num">01 — SEND</div><h3>Drop the footage</h3><p>Send raw files and a one-line brief: what it's for, the vibe, and any references you love.</p></div>
-      <div class="card reveal"><div class="num">02 — CUT</div><h3>First cut in days</h3><p>I edit, grade and sound-design the whole thing, then send a private review link with timestamps.</p></div>
-      <div class="card reveal"><div class="num">03 — SHIP</div><h3>Two rounds of changes</h3><p>You leave notes, I refine. You get final files in every format you need, ready to post.</p></div>
+      <div class="card reveal"><div class="idx" data-hr="01 / POŠALJI">01 / SEND</div><h3 data-hr="Pošalji materijal">Drop the footage</h3><p data-hr="Pošalji sirove snimke i kratki brief: čemu video služi, kakav vibe želiš i reference koje ti se sviđaju.">Send raw files and a one-line brief: what it's for, the vibe, and any references you love.</p></div>
+      <div class="card reveal"><div class="idx" data-hr="02 / MONTAŽA">02 / CUT</div><h3 data-hr="Prva verzija za par dana">First cut in days</h3><p data-hr="Montiram, radim color grade i sound design, pa ti šaljem privatni link za pregled.">I edit, grade and sound-design the whole thing, then send you a private review link.</p></div>
+      <div class="card reveal"><div class="idx" data-hr="03 / ISPORUKA">03 / SHIP</div><h3 data-hr="Dvije runde izmjena">Two rounds of changes</h3><p data-hr="Ti ostaviš komentare, ja doradim. Dobiješ finalne datoteke u svim formatima koje trebaš, spremne za objavu.">You leave notes, I refine. You get final files in every format you need, ready to post.</p></div>
     </div>
   </div>
 </section>
@@ -519,18 +500,16 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
 <section id="about">
   <div class="wrap about">
     <div class="reveal">
-      <div class="tc eyebrow" style="margin-bottom:24px">Why dinoedits</div>
-      <blockquote>Most videos lose people in the first ten seconds. My job is to make sure <em>yours doesn't</em> — every cut, caption and beat earns the next one.</blockquote>
-      <div class="sig">
-        <b>Dino</b><span>— editor behind dinoedits</span>
-      </div>
+      <div class="tc" data-hr="Zašto dinoedits">Why dinoedits</div>
+      <blockquote data-hr="Većina videa izgubi gledatelje u prvih nekoliko sekundi. Moj posao je da ih <em>tvoj zadrži.</em> Svaki rez, titl i beat mora zaslužiti sljedeći.">Most videos lose people in the first few seconds. My job is to make sure <em>yours doesn't.</em> Every cut, caption and beat has to earn the next one.</blockquote>
+      <p class="sig"><b>Dino</b>, <span data-hr="editor iza dinoedits">the editor behind dinoedits</span></p>
     </div>
-    <div class="about-card reveal">
-      <div class="stat"><span>Videos delivered</span><b>50+</b></div>
-      <div class="stat"><span>Avg. first cut</span><b>3 days</b></div>
-      <div class="stat"><span>Revisions included</span><b>2 rounds</b></div>
-      <div class="stat"><span>Repeat clients</span><b>100%</b></div>
-    </div>
+    <dl class="card reveal">
+      <div class="stat"><dt data-hr="Isporučenih videa">Videos delivered</dt><dd>50+</dd></div>
+      <div class="stat"><dt data-hr="Rok za short-form">Short-form turnaround</dt><dd>48 h</dd></div>
+      <div class="stat"><dt data-hr="Izmjene u cijeni">Revisions included</dt><dd data-hr="2 runde">2 rounds</dd></div>
+      <div class="stat"><dt data-hr="Klijenti koji se vraćaju">Repeat clients</dt><dd>100%</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -538,15 +517,17 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
 <section id="contact">
   <div class="wrap">
     <div class="cta reveal">
-      <div class="tc eyebrow" style="justify-content:center;margin-bottom:18px">Let's roll</div>
-      <h2>Got footage? Let's cut it.</h2>
-      <p>Tell me what you're making. I'll reply with a plan, a price and a start date — usually within a day.</p>
+      <div class="tc" data-hr="Javi se">Let's roll</div>
+      <h2 data-hr="Imaš snimke? Idemo ih montirati.">Got footage? Let's cut it.</h2>
+      <p data-hr="Reci mi što radiš i kad ti odgovara poziv. Javim se s planom, cijenom i datumom početka, obično unutar jednog dana.">Tell me what you're making and when you're free to talk. I'll reply with a plan, a price and a start date, usually within a day.</p>
       <div class="cta-actions">
-        <!-- REPLACE: EMAIL  — change the address below to your real inbox -->
-        <a class="btn btn-primary btn-lg" href="mailto:dino@dinoedits.com?subject=Project%20enquiry%20—%20dinoedits&body=Hi%20Dino,%0D%0A%0D%0AHere's%20what%20I'm%20making:%0D%0A-%20Type%20of%20video:%0D%0A-%20Length:%0D%0A-%20Deadline:%0D%0A-%20Link%20to%20footage%2Freferences:%0D%0A">Book a call →</a>
-        <a class="btn btn-ghost btn-lg" href="https://instagram.com/dino.render" target="_blank" rel="noopener">Message on Instagram</a>
+        <a class="btn btn-primary btn-lg"
+          href="mailto:dino@dinoedits.com?subject=Book%20a%20call&amp;body=Hi%20Dino%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%20call.%0D%0A%0D%0AWhat%20I%27m%20making%3A%20%0D%0ADeadline%3A%20%0D%0ALink%20to%20footage%20or%20references%3A%20%0D%0ATimes%20that%20work%20for%20me%3A%20"
+          data-hr-href="mailto:dino@dinoedits.com?subject=Dogovor%20za%20poziv&amp;body=Bok%20Dino%2C%0D%0A%0D%0A%C5%BEelim%20dogovoriti%20poziv.%0D%0A%0D%0A%C5%A0to%20radim%3A%20%0D%0ARok%3A%20%0D%0ALink%20na%20snimke%20ili%20reference%3A%20%0D%0ATermini%20koji%20mi%20odgovaraju%3A%20"
+          data-hr="Dogovori poziv mailom">Book a call by email</a>
+        <a class="btn btn-ghost btn-lg" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="Piši mi na Instagram">Message on Instagram</a>
       </div>
-      <div class="small">Or reach me at <a href="mailto:dino@dinoedits.com">dino@dinoedits.com</a> · Instagram <a href="https://instagram.com/dino.render" target="_blank" rel="noopener">@dino.render</a></div>
+      <div class="mail"><a href="mailto:dino@dinoedits.com">dino@dinoedits.com</a><button type="button" id="copyMail" aria-live="polite" data-hr="Kopiraj">Copy</button></div>
     </div>
   </div>
 </section>
@@ -557,137 +538,102 @@ footer{border-top:1px solid var(--line);padding:50px 0 60px;margin-top:clamp(60p
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a href="#top" class="logo">dino<span>edits</span></a>
+      <a href="#top" class="logo"><span>dino<i>edits</i></span></a>
       <div class="foot-links">
-        <a href="#work">Work</a>
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
+        <a href="#work" data-hr="Radovi">Work</a>
+        <a href="#services" data-hr="Usluge">Services</a>
+        <a href="#process" data-hr="Proces">Process</a>
         <a href="https://instagram.com/dino.render" target="_blank" rel="noopener">Instagram</a>
         <a href="mailto:dino@dinoedits.com">Email</a>
       </div>
     </div>
     <div class="copy">
-      <span>© 2026 dinoedits — video editing</span>
-      <span>Built to be watched.</span>
+      <span>© <span id="year">2026</span> dinoedits</span>
+      <span data-hr="Napravljeno da se gleda.">Built to be watched.</span>
     </div>
   </div>
 </footer>
-
-<!-- in-page video player -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player">
-  <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
-  <div class="modal-player"><iframe id="modalFrame" title="dinoedits edit"
-    allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
 </div>
 
+<!-- in-page video player -->
+<dialog class="modal" id="modal" aria-label="Video">
+  <div class="modal-player" id="player"></div>
+  <button type="button" class="modal-close" id="modalClose" aria-label="Close" autofocus>&times;</button>
+</dialog>
+
 <script>
-// mobile menu
-const mb=document.getElementById('menubtn'),nl=document.getElementById('navlinks');
-mb.addEventListener('click',()=>nl.classList.toggle('open'));
-nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nl.classList.remove('open')));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const root=document.documentElement;
+$('#year').textContent=new Date().getFullYear();
 
-// gallery filter
-const chips=document.querySelectorAll('.chip'),works=document.querySelectorAll('.work');
-chips.forEach(c=>c.addEventListener('click',()=>{
-  chips.forEach(x=>x.classList.remove('active'));c.classList.add('active');
-  const f=c.dataset.filter;
-  works.forEach(w=>{w.style.display=(f==='all'||w.dataset.cat===f)?'':'none';});
-}));
-
-// reel placeholder click (until a real video is added)
-const rb=document.getElementById('reelbox');
-if(rb&&!rb.querySelector('video,iframe')){
-  rb.addEventListener('click',()=>{
-    rb.querySelector('.reel-meta').innerHTML='<span class="dim">Drop your reel here</span> &nbsp; see "REPLACE: SHOWREEL" in the code';
-  });
+// ---------- YouTube, loaded only on click ----------
+function player(id,title,extra=''){
+  const f=document.createElement('iframe');
+  f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${extra}`;
+  f.title=title;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
+  f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  return f;
 }
-
-// scroll reveal
-const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.14});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-// in-page short player
-const modal=document.getElementById('modal'),frame=document.getElementById('modalFrame');
-function openReel(id){
-  frame.src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-  modal.classList.add('open');document.body.style.overflow='hidden';
-}
-function closeReel(){modal.classList.remove('open');frame.src='';document.body.style.overflow='';}
-document.querySelectorAll('.work .cover').forEach(a=>{
-  a.addEventListener('click',e=>{
-    e.preventDefault();
-    const id=a.href.split('/shorts/')[1].split(/[?&#]/)[0];
-    openReel(id);
-  });
+const reel=$('#showreel');
+reel.querySelector('button').addEventListener('click',()=>{
+  const f=player(reel.dataset.yt,'dinoedits showreel');reel.replaceChildren(f);f.focus();
 });
-document.getElementById('modalClose').addEventListener('click',closeReel);
-modal.addEventListener('click',e=>{if(e.target===modal)closeReel();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeReel();});
+
+const modal=$('#modal');
+$$('.work').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return; // let people open YouTube in a new tab
+  e.preventDefault();
+  const id=a.pathname.split('/').pop();
+  $('#player').replaceChildren(player(id,a.querySelector('.ttl').textContent,`&loop=1&playlist=${id}`));
+  root.style.overflow='hidden';modal.showModal();
+}));
+modal.addEventListener('close',()=>{$('#player').replaceChildren();root.style.overflow='';});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close();});
+$('#modalClose').addEventListener('click',()=>modal.close());
+
+// ---------- mobile menu ----------
+const mb=$('#menubtn'),nl=$('#navlinks');
+function menu(open){nl.classList.toggle('open',open);mb.setAttribute('aria-expanded',open);mb.textContent=open?'✕':'☰';}
+mb.addEventListener('click',()=>menu(!nl.classList.contains('open')));
+nl.addEventListener('click',e=>{if(e.target.closest('a'))menu(false);});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nl.classList.contains('open')){menu(false);mb.focus();}});
+
+// ---------- copy email ----------
+const cm=$('#copyMail');
+cm.addEventListener('click',async()=>{
+  const hr=root.lang==='hr';let msg=hr?'Kopirano':'Copied';
+  try{await navigator.clipboard.writeText('dino@dinoedits.com');}
+  catch(e){getSelection().selectAllChildren($('.mail a'));msg='Ctrl+C';}
+  cm.textContent=msg;setTimeout(()=>{cm.textContent=root.lang==='hr'?'Kopiraj':'Copy';},2000);
+});
+
+// ---------- scroll reveal ----------
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+$$('.reveal').forEach(el=>io.observe(el));
 
 // ---------- language (HR / EN) ----------
-const I18N=[
- ['.nav-links a[href="#work"]','Radovi'],
- ['.nav-links a[href="#services"]','Usluge'],
- ['.nav-links a[href="#process"]','Proces'],
- ['.nav-links a.btn-primary','Rezerviraj poziv'],
- ['.hero .eyebrow','REC · video editor za najam'],
- ['.hero h1','Montaža koja <em>drži pažnju.</em>'],
- ['.hero-lede','Ja sam Dino — video editor specijaliziran za <strong>short-form</strong>, uz YouTube i brand videe, za ljude koji radije stvaraju nego sjede u montaži u 2 ujutro. Pritisni play.'],
- ['#work .eyebrow','Odabrani radovi'],
- ['#work h2','Nedavne montaže.'],
- ['#work .section-head p','Pravi projekti, prava gledanost. Klikni bilo koji okvir za gledanje.'],
- ['#services .eyebrow','Što montiram'],
- ['#services h2','Odaberi format, montažu prepusti meni.'],
- ['#services .section-head p','Svaki projekt je drugačiji, pa je cijena prilagođena tvom materijalu, dužini i roku. Pošalji DM i isti dan šaljem ponudu.'],
- ['#services .svc-row:nth-of-type(1) p','Kuke, titlovi, sound design i ritam koji preživljavaju scroll. Vertikalno izvorno.'],
- ['#services .svc-row:nth-of-type(1) .price','DM za cijenu →<small>48h rok</small>'],
- ['#services .svc-row:nth-of-type(2) p','Struktura priče, B-roll, motion graphics i retention montaža za videe od 8–20 minuta.'],
- ['#services .svc-row:nth-of-type(2) .price','DM za cijenu →<small>3–5 dana</small>'],
- ['#services .svc-row:nth-of-type(3) h3','Brand i founder videi'],
- ['#services .svc-row:nth-of-type(3) p','Uglađene, filmske montaže s gradingom i zvukom za web, oglase i lansiranja.'],
- ['#services .svc-row:nth-of-type(3) .price','DM za cijenu →<small>po dogovoru</small>'],
- ['#process .eyebrow','Kako ide'],
- ['#process h2','Jednostavna suradnja. Uvijek na vrijeme.'],
- ['#process .section-head p','Bez agencijskih slojeva, bez ignoriranja. Razgovaraš s osobom koja montira — sa mnom.'],
- ['.proc .card:nth-of-type(1) .num','01 — POŠALJI'],
- ['.proc .card:nth-of-type(1) h3','Pošalji materijal'],
- ['.proc .card:nth-of-type(1) p','Pošalji sirove fajlove i kratki brief: za što je, kakav vibe i reference koje voliš.'],
- ['.proc .card:nth-of-type(2) .num','02 — MONTAŽA'],
- ['.proc .card:nth-of-type(2) h3','Prva verzija za par dana'],
- ['.proc .card:nth-of-type(2) p','Montiram, gradiram i radim sound design, pa šaljem privatni link za pregled s timestampovima.'],
- ['.proc .card:nth-of-type(3) .num','03 — ISPORUKA'],
- ['.proc .card:nth-of-type(3) h3','Dvije runde izmjena'],
- ['.proc .card:nth-of-type(3) p','Ostaviš komentare, ja doradim. Dobiješ finalne fajlove u svim formatima, spremne za objavu.'],
- ['.about .eyebrow','Zašto dinoedits'],
- ['.about blockquote','Većina videa izgubi gledatelje u prvih deset sekundi. Moj posao je da tvoj ne — svaki rez, titl i beat zarađuje sljedeći.'],
- ['.about .sig span','— editor iza dinoedits'],
- ['.about-card .stat:nth-of-type(1) span','Isporučeni videi'],
- ['.about-card .stat:nth-of-type(2) span','Prosječna prva verzija'],
- ['.about-card .stat:nth-of-type(3) span','Uključene izmjene'],
- ['.about-card .stat:nth-of-type(4) span','Klijenti koji se vraćaju'],
- ['#contact .eyebrow','Idemo'],
- ['#contact h2','Imaš materijal? Idemo montirati.'],
- ['.cta p','Reci mi što radiš. Odgovaram s planom, cijenom i datumom početka — obično unutar dana.'],
- ['.cta .btn-primary','Rezerviraj poziv →'],
- ['.cta .btn-ghost','Poruka na Instagramu'],
- ['.cta .small','Ili me kontaktiraj na <a href="mailto:dino@dinoedits.com">dino@dinoedits.com</a> · Instagram <a href="https://instagram.com/dino.render" target="_blank" rel="noopener">@dino.render</a>'],
- ['footer .foot-links a:nth-of-type(1)','Radovi'],
- ['footer .foot-links a:nth-of-type(2)','Usluge'],
- ['footer .foot-links a:nth-of-type(3)','Proces'],
- ['.copy span:nth-of-type(1)','© 2026 dinoedits — video montaža'],
- ['.copy span:nth-of-type(2)','Stvoreno da se gleda.']
-];
-const enCache=new Map();
-I18N.forEach(([sel])=>{const el=document.querySelector(sel);if(el)enCache.set(sel,el.innerHTML);});
-function markActive(l){document.querySelectorAll('.lang button, .lg-btns button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));}
+const tr=$$('[data-hr]').map(el=>({el,en:el.innerHTML,hr:el.dataset.hr}));
+const links=$$('[data-hr-href]').map(el=>({el,en:el.getAttribute('href'),hr:el.dataset.hrHref}));
+const titles={en:document.title,hr:'dinoedits | Short-form video editor'};
 function applyLang(l){
-  I18N.forEach(([sel,hr])=>{const el=document.querySelector(sel);if(!el)return;el.innerHTML=(l==='hr')?hr:enCache.get(sel);});
-  document.documentElement.lang=l;document.documentElement.dataset.lang=l;markActive(l);
+  tr.forEach(t=>{t.el.innerHTML=t[l];});
+  links.forEach(t=>t.el.setAttribute('href',t[l]));
+  root.lang=l;root.dataset.lang=l;document.title=titles[l];
+  $('#modalClose').setAttribute('aria-label',l==='hr'?'Zatvori':'Close');
+  mb.setAttribute('aria-label',l==='hr'?'Izbornik':'Menu');
+  $$('.lang button').forEach(b=>{const on=b.dataset.l===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  $('#page').inert=false;
 }
-function chooseLang(l){localStorage.setItem('dinoedits_lang',l);applyLang(l);}
-document.querySelectorAll('.lang button, .lg-btns button').forEach(b=>b.addEventListener('click',()=>chooseLang(b.dataset.l)));
-const savedLang=localStorage.getItem('dinoedits_lang');
-if(savedLang){applyLang(savedLang);} else {markActive('en');}
+function chooseLang(l){try{localStorage.setItem('dinoedits_lang',l);}catch(e){}applyLang(l);}
+$$('button[data-l]').forEach(b=>b.addEventListener('click',()=>chooseLang(b.dataset.l)));
+if(root.dataset.lang)applyLang(root.dataset.lang);
+else{
+  const guess=(navigator.language||'').startsWith('hr')?'hr':'en';
+  $('#page').inert=true;
+  $(`.lg-btns [data-l=${guess}]`).focus({focusVisible:false});
+  $('#langGate').addEventListener('keydown',e=>{if(e.key==='Escape')chooseLang(guess);});
+}
 </script>
 </body>
 </html>
