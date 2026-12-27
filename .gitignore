@@ -1,3 +1,10 @@
 # Ignore stray notes / non-site files in this folder
 *.txt
 !robots.txt
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
