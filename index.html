@@ -3,27 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>dinoedits | Short-form video editor for creators and brands</title>
-<meta name="description" content="Dino edits short-form video for creators and brands: Reels, TikTok and Shorts, plus YouTube and brand films. Watch the showreel and send a message for a quote.">
+<title>DinoEdits | Video editor for business and fitness coaches</title>
+<meta name="description" content="DinoEdits is a video editing service run by Dino: talking-head and short-form videos for business and fitness coaches, plus YouTube long-form.">
 <link rel="canonical" href="https://dinoedits.com/">
-<meta name="theme-color" content="#0E0D0B">
+<meta name="theme-color" content="#07111f">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="dinoedits">
+<meta property="og:site_name" content="DinoEdits">
 <meta property="og:url" content="https://dinoedits.com/">
-<meta property="og:title" content="dinoedits | Short-form video editor">
-<meta property="og:description" content="Edits that earn the watch. Reels, TikTok and Shorts, plus YouTube and brand films.">
+<meta property="og:title" content="DinoEdits | Video editor for business and fitness coaches">
+<meta property="og:description" content="Edits that earn the watch. Talking-head and short-form videos, plus YouTube long-form.">
 <meta property="og:image" content="https://dinoedits.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="dinoedits: Edits that earn the watch">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"dinoedits","url":"https://dinoedits.com/","logo":"https://dinoedits.com/logo.png","email":"dino@dinoedits.com","description":"Short-form video editing for creators and brands, plus YouTube and brand films.","sameAs":["https://instagram.com/dino.render"]}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://dinoedits.com/#website", "url": "https://dinoedits.com/", "name": "DinoEdits", "alternateName": ["Dino Edits", "dinoedits", "dinoedits.com"], "inLanguage": ["en", "hr"], "publisher": {"@id": "https://dinoedits.com/#org"}}, {"@type": "Organization", "@id": "https://dinoedits.com/#org", "name": "DinoEdits", "alternateName": ["Dino Edits", "dinoedits"], "url": "https://dinoedits.com/", "logo": "https://dinoedits.com/logo.png", "image": "https://dinoedits.com/og.png", "description": "DinoEdits is a video editing service run by Dino: talking-head and short-form videos for business and fitness coaches, plus YouTube long-form.", "disambiguatingDescription": "A freelance video editing service. Not a dinosaur or Jurassic World fan edit channel.", "founder": {"@type": "Person", "name": "Dino", "jobTitle": "Video editor", "url": "https://dinoedits.com/"}, "knowsAbout": ["Video editing", "Talking-head videos", "Short-form video", "Instagram Reels", "TikTok", "YouTube Shorts", "YouTube long-form video", "Motion graphics"], "audience": {"@type": "Audience", "audienceType": "Business coaches and fitness coaches"}, "sameAs": ["https://www.youtube.com/@DinoEditsReal", "https://www.instagram.com/dino.render/"]}]}
 </script>
-<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/InstrumentSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="thumbs/hero.webp" as="image">
+<link rel="preload" href="thumbs/bg.webp" as="image">
 <script>
 // runs before first paint: remembers the language, and never breaks if storage is blocked
 (function(d){var l='';try{l=localStorage.getItem('dinoedits_lang')}catch(e){}
@@ -32,278 +33,269 @@ d.dataset.lang=(l==='hr'||l==='en')?l:'';d.classList.add('js')})(document.docume
 
 <!-- Translations: English is the text in the page, Croatian sits next to it in data-hr. -->
 <style>
-@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/fraunces-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/space-mono-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/space-mono-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face{font-family:'Instrument Sans';font-weight:400;font-display:swap;src:url(fonts/InstrumentSans-Regular.ttf) format('truetype')}
+@font-face{font-family:'Instrument Sans';font-weight:700;font-display:swap;src:url(fonts/InstrumentSans-Bold.ttf) format('truetype')}
 
 :root{
-  --ink:#0E0D0B;          /* warm near-black */
-  --ink-2:#16140F;        /* raised panel    */
-  --paper:#F4EFE6;        /* warm off-white  */
-  --muted:#A39C8E;        /* warm grey       */
-  --line:rgba(244,239,230,.12);
-  --ember:#E9A23B;        /* amber accent    */
-  --ember-2:#E0623A;      /* ember accent    */
-  --serif:"Fraunces",Georgia,serif;
-  --sans:"Inter",system-ui,sans-serif;
-  --mono:"Space Mono","SFMono-Regular",monospace;
-  --maxw:1180px;
+  --bg:#07111f;           /* deep night blue: the opposite of the orange, so the button pops */
+  --sky-1:#0e2440;        /* the same blue, lighter towards the bottom of the screen */
+  --sky-2:#1c426b;
+  --sky-3:#2d5f90;
+  --raised:#16263b;
+  --text:#f1f4f8;
+  --muted:#c9d5e3;
+  --accent:#f2a33a;       /* only on: main button, playhead, focus ring */
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4vw,56px);
+  --gap:clamp(12px,1.6vw,24px);
+  --space:clamp(96px,13vw,200px);
+  --head:72px;
 }
-
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{
-  background:var(--ink);
-  color:var(--paper);
-  font-family:var(--sans);
-  font-size:16px;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
+/* every picture has a fixed size, so the browser never needs to correct the scroll position by itself */
+html{overflow-anchor:none;scroll-padding-top:calc(var(--head) + 24px);-webkit-text-size-adjust:100%;background:var(--bg)}
+body{color:var(--text);font:400 17px/1.55 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+/* background: one hue, dark behind the menu, lighter below, with film grain so it never looks flat.
+   It stays put while the page scrolls and turns down behind the videos. */
+.sky{position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-1;pointer-events:none;transform:translateZ(0);background:url(thumbs/grain.png) 0 0/160px,url(thumbs/bg.webp) 50% 0/cover,var(--sky-1)}
+@supports(animation-timeline:scroll()){
+  @media(min-width:901px){.sky{animation:sky linear both;animation-timeline:scroll(root)}}
+  @keyframes sky{0%,8%{opacity:1}24%,72%{opacity:.72}96%,100%{opacity:1}}
 }
-::selection{background:var(--ember);color:var(--ink)}
-:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
-
-/* Film grain overlay */
-body::after{
-  content:"";
-  position:fixed;inset:0;z-index:9999;pointer-events:none;
-  opacity:.045;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+::selection{background:var(--text);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
 a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
+img,video{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--ember);color:var(--ink);padding:10px 16px;border-radius:8px}
+.wrap{max-width:1560px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:16px;top:-80px;z-index:200;background:var(--text);color:var(--bg);padding:12px 18px;border-radius:10px}
 .skip:focus{top:12px}
+h1,h2,h3{font-weight:700;letter-spacing:-.03em;word-spacing:.04em;line-height:1;text-wrap:balance}
+p{text-wrap:pretty}
+h2{font-size:clamp(38px,5.6vw,92px)}
+.link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:var(--muted)}
 
-/* timecode label */
-.tc{
-  font-family:var(--mono);font-size:12px;letter-spacing:.08em;
-  color:var(--ember);text-transform:uppercase;
-  display:flex;align-items:center;gap:8px;margin-bottom:20px;
-}
-.tc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember-2);animation:rec 2s infinite}
-@keyframes rec{0%{box-shadow:0 0 0 0 rgba(224,98,58,.5)}70%{box-shadow:0 0 0 7px rgba(224,98,58,0)}100%{box-shadow:0 0 0 0 rgba(224,98,58,0)}}
+/* every pressable thing answers the press */
+.btn,.pick button,.work .clip,.hero-clip,.seg,.round,.lang button,.lg-btns button{transition:transform .16s var(--out),background-color .16s ease,color .16s ease}
+.btn:active,.pick button:active,.work:active .clip,.hero-clip:active,.round:active,.lg-btns button:active{transform:scale(.97)}
 
 /* ---------- NAV ---------- */
-header{position:sticky;top:0;z-index:100;background:rgba(14,13,11,.94);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;gap:28px;height:72px}
-.logo{display:inline-flex;align-items:center;gap:10px;margin-right:auto;font-family:var(--serif);font-size:23px;font-weight:600;letter-spacing:-.01em}
-.logo i{font-style:normal;color:var(--ember)}
-.nav-links{display:flex;gap:30px;align-items:center}
-.nav-links a{font-size:14.5px;color:var(--muted);transition:color .2s}
-.nav-links a:hover{color:var(--paper)}
-.btn{
-  font-size:14.5px;font-weight:500;line-height:1.5;white-space:nowrap;
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  padding:11px 20px;border-radius:100px;border:1px solid transparent;
-  transition:transform .15s,background .2s,border-color .2s;
-}
-.btn:focus-visible{border-radius:100px}
-.btn-primary{background:var(--ember);color:var(--ink)}
-.btn-primary:hover{transform:translateY(-1px);background:var(--paper)}
-.btn-ghost{border-color:rgba(244,239,230,.3);color:var(--paper)}
-.btn-ghost:hover{border-color:var(--paper)}
-.menu-btn{display:none;width:44px;height:44px;margin-right:-12px;font-size:24px;line-height:1}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:100px;overflow:hidden}
-.lang button{font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:7px 13px;color:var(--muted);transition:.2s}
-.lang button:hover{color:var(--paper)}
-.lang button.on{background:var(--paper);color:var(--ink)}
-.lang button:focus-visible{outline-offset:-3px;border-radius:100px}
+header{position:sticky;top:0;z-index:100;background:url(thumbs/grain.png) 0 0/160px,var(--bg)}
+nav{display:flex;align-items:center;gap:32px;height:var(--head)}
+.logo{display:inline-flex;align-items:center;gap:10px;margin-right:auto;font-size:21px;font-weight:700;letter-spacing:-.03em}
+.nav-links{display:flex;gap:30px;align-items:center;font-size:16px}
+.nav-links a{color:var(--muted);transition:color .16s ease}
+.lang{display:inline-flex;gap:2px}
+.lang button{min-width:40px;min-height:44px;color:var(--muted);font-size:15px}
+.lang button.on{color:var(--text);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;line-height:1.1;letter-spacing:-.015em;white-space:nowrap;border-radius:999px}
+.btn:focus-visible{border-radius:999px}
+.btn-nav{min-height:44px;padding:0 20px;font-size:16px;background:var(--raised)}
+.btn-main{background:var(--accent);color:#17100a}
+.menu-btn{display:none;width:44px;height:44px;margin-right:-10px;place-items:center}
+.menu-btn svg{width:24px;height:24px}
 
 /* ---------- HERO ---------- */
-.hero{padding:clamp(46px,7vw,84px) 0 clamp(40px,6vw,70px)}
-.hero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
-h1{
-  font-family:var(--serif);font-weight:500;
-  font-size:clamp(40px,7.2vw,88px);line-height:1;letter-spacing:-.02em;
-  max-width:14ch;text-wrap:balance;
+.hero{display:grid;grid-template-columns:1fr auto;gap:clamp(32px,5vw,96px);align-items:end;padding-top:12px}
+.hero h1{font-size:clamp(52px,min(10.4vw,19svh),180px);line-height:.92;letter-spacing:-.045em;word-spacing:.05em;max-width:7.2ch;text-wrap:initial}
+.hero p{max-width:30ch;margin:clamp(24px,2.6vw,40px) 0;font-size:clamp(18px,1.6vw,25px);line-height:1.35;color:var(--muted)}
+.hero .btn-main{font-size:clamp(20px,1.7vw,26px);padding:clamp(20px,1.7vw,28px) clamp(34px,3vw,50px)}
+.hero-media{position:relative;height:calc(100svh - var(--head) - 40px);min-height:480px;max-height:1000px;aspect-ratio:9/16}
+.hero-clip{display:block;width:100%;height:100%;border-radius:28px;overflow:hidden;background:#c9caca}
+.hero-clip:focus-visible{border-radius:28px}
+.hero-clip video{width:100%;height:100%;object-fit:cover}
+.hero-clip span{position:absolute;left:12px;right:12px;bottom:12px;padding:14px 18px;border-radius:16px;background:rgba(7,17,31,.9);text-align:left;font-size:16px;line-height:1.3;color:var(--muted)}
+.hero-clip b{display:block;color:var(--text)}
+.round{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:16px;display:grid;place-items:center;background:rgba(7,17,31,.9)}
+.round svg{width:16px;height:16px;fill:currentColor}
+.round .i-play,.paused .round .i-pause{display:none}
+.paused .round .i-play{display:block}
+@media(prefers-reduced-motion:no-preference){
+  .js:not([data-lang=""]):not(.picked) .hero-in>*{animation:rise .7s var(--out) backwards}
+  .hero-in>:nth-child(2){animation-delay:.07s!important}
+  .hero-in>:nth-child(3){animation-delay:.14s!important}
+  @keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(8px)}}
 }
-h1 em,blockquote em{font-style:italic;color:var(--ember)}
-.hero-lede{max-width:38ch;color:var(--muted);font-size:clamp(16px,1.4vw,18px)}
-.hero-lede strong{color:var(--paper);font-weight:500;white-space:nowrap}
-@media(min-width:1001px){.hero-top{flex-wrap:nowrap}.hero-lede{flex:0 1 380px;padding-bottom:8px}}
 
-/* showreel film gate */
-.reel{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0b0a07;aspect-ratio:16/9}
-.reel iframe,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-.reel button{position:absolute;inset:0;width:100%;height:100%;text-align:left}
-.reel button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,7,5,.75))}
-.reel button:focus-visible{outline-offset:-4px;border-radius:14px}
-.play{position:absolute;z-index:2;left:clamp(12px,2.4vw,28px);bottom:clamp(12px,2.4vw,28px);
-  display:flex;align-items:center;gap:12px;padding:clamp(10px,1.3vw,15px) clamp(16px,2vw,26px);border-radius:100px;
-  background:var(--ember);color:var(--ink);font-weight:600;font-size:clamp(14px,1.4vw,17px);transition:transform .2s,background .2s}
-.play::before{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--ink)}
-.reel button:hover .play{transform:scale(1.04);background:var(--paper)}
+/* ---------- SHOWREEL: grows into the screen as you scroll ---------- */
+.zoom{margin-top:clamp(56px,8vw,120px)}
+.zoom-h{padding:0 var(--pad) clamp(24px,3.4vw,56px)}
+.reel{position:relative;z-index:1;width:100%;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#071003}
+.reel video,.reel iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.reel button{position:absolute;inset:0;width:100%;height:100%}
+.reel button:focus-visible{outline-offset:-6px;border-radius:20px}
+.reel .cue{position:absolute;left:clamp(12px,2vw,28px);bottom:clamp(12px,2vw,28px);padding:clamp(11px,1.1vw,18px) clamp(18px,1.7vw,28px);border-radius:999px;background:var(--text);color:var(--bg);font-weight:700;font-size:clamp(15px,1.3vw,20px);line-height:1.2}
+@supports(animation-timeline:view()){
+  @media(min-width:901px) and (prefers-reduced-motion:no-preference){
+    .zoom{height:190vh;view-timeline:--zoom block}
+    .zoom-pin{position:sticky;top:0;height:100svh;padding-top:var(--head);display:grid;place-items:center;overflow:clip}
+    .zoom .reel{width:min(100vw,calc((100svh - var(--head))*16/9));animation:zoom linear both;animation-timeline:--zoom;animation-range:entry 85% contain 70%}
+    .zoom .reel{transform-origin:50% 88%}
+    /* the title fills the space above the small video, which then grows over it */
+    .zoom-h{position:absolute;top:calc(var(--head) + 3svh);left:0;right:0;padding:0;text-align:center;font-size:min(20vw,27svh);letter-spacing:-.055em;line-height:1}
+    @keyframes zoom{from{transform:scale(.58)}}
+  }
+}
 
-/* marquee strip */
-.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--ink-2)}
-.strip-row{display:flex;width:max-content;padding:16px 0;white-space:nowrap;font-family:var(--mono);
-  font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
-  animation:marq 36s linear infinite}
-.strip-row span{display:flex;justify-content:space-around;min-width:100vw}
-.strip-row span>*{padding:0 24px;font-weight:400}
-.strip-row b{color:var(--ember)}
-.strip:hover .strip-row{animation-play-state:paused}
-@keyframes marq{to{transform:translateX(-50%)}}
+/* ---------- WHO IT'S FOR ---------- */
+.niche{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.5fr);gap:clamp(32px,5vw,96px);align-items:center}
+.niche .btn-main{padding:clamp(18px,1.5vw,24px) clamp(26px,2.4vw,38px);font-size:clamp(18px,1.6vw,24px)}
+.niche .sub{margin:28px 0 36px;max-width:34ch;font-size:clamp(18px,1.5vw,23px);line-height:1.4;color:var(--muted)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,28px)}
+.duo .hero-clip{position:relative;display:block;height:auto;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--raised)}
+.duo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.duo h3{margin-top:22px;font-size:clamp(24px,2.2vw,36px)}
+.duo p{margin-top:12px;color:var(--muted);font-size:clamp(16px,1.2vw,19px);line-height:1.45}
+.duo .link{display:inline-block;padding:10px 0}
 
-/* ---------- SECTION SHELL ---------- */
-section{padding:clamp(56px,8vw,104px) 0}
-.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
-h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,54px);line-height:1.06;letter-spacing:-.02em;max-width:18ch;text-wrap:balance}
-.section-head p{max-width:38ch;color:var(--muted)}
+/* ---------- WORK ---------- */
+section{padding-top:var(--space)}
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:clamp(28px,3.4vw,56px)}
+.pick{display:none;gap:6px;padding:6px;border-radius:999px;background:var(--raised)}
+.js .pick{display:flex}
+.pick button{min-height:48px;padding:0 24px;border-radius:999px;color:var(--muted);font-weight:700;letter-spacing:-.015em;white-space:nowrap}
+.pick button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.pick button:focus-visible{border-radius:999px}
+.gallery{display:grid;gap:clamp(28px,3vw,48px) var(--gap)}
+.g-own.gallery{grid-template-columns:repeat(12,1fr)}
+.g-own .work{grid-column:span 3}
+.g-own .work:nth-child(-n+3){grid-column:span 4}
+.g-client.gallery{grid-template-columns:repeat(20,1fr)}
+.g-client .work{grid-column:span 4}
+.g-client .work:nth-child(-n+4){grid-column:span 5}
+.work{display:block}
+.work .clip{position:relative;display:block;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised)}
+.work:focus-visible{outline-offset:6px;border-radius:20px}
+.work img,.work video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.work video{opacity:0;transition:opacity .2s ease}
+.work video.on{opacity:1}
+.work .ttl{display:block;margin-top:14px;font-weight:700;font-size:18px;line-height:1.25;letter-spacing:-.02em}
+.g-own .work:nth-child(-n+3) .ttl{font-size:clamp(18px,1.8vw,28px)}
+.group-h{margin:0 0 24px;font-size:28px}
+.gallery+.group-h{margin-top:64px}
+.js .group-h{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.js #groups[data-show=own] .g-client,.js #groups[data-show=client] .g-own{display:none}
 
-/* ---------- GALLERY ---------- centred flex, so any number of videos ends tidily */
-.gallery{--cols:4;--gap:18px;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap)}
-.work{position:relative;flex:0 0 calc((100% - (var(--cols) - 1)*var(--gap))/var(--cols));
-  aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#15130e;isolation:isolate}
-.work:focus-visible{border-radius:12px}
-.work img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.work:hover img{transform:scale(1.04)}
-.work::before{content:"";position:absolute;inset:0;z-index:1;
-  background:linear-gradient(180deg,rgba(8,7,5,.35),transparent 18%,transparent 60%,rgba(8,7,5,.92))}
-.work::after{content:"";position:absolute;inset:0;z-index:2;border:1px solid var(--line);border-radius:inherit}
-.work .ttl{position:absolute;z-index:2;left:14px;right:14px;bottom:14px;font-family:var(--serif);font-size:clamp(16px,1.5vw,19px);font-weight:500;line-height:1.2}
-.work .vplay{position:absolute;z-index:2;top:10px;right:10px;width:34px;height:34px;border-radius:50%;
-  background:rgba(14,13,11,.72);display:grid;place-items:center;transition:background .2s}
-.work .vplay::after{content:"";margin-left:2px;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent var(--paper)}
-.work:hover .vplay{background:var(--ember)}
-.work:hover .vplay::after{border-left-color:var(--ink)}
+/* ---------- HOOK, STAGE BY STAGE ---------- */
+#hook{overflow-x:clip} /* the playhead slides past the edge */
+.hook{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,6vw,120px);align-items:end}
+.hook-screen{height:min(80svh,860px);min-height:460px;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:var(--raised)}
+/* one file holds all five stages side by side, so switching is an instant cut in perfect sync */
+.hook-screen video{width:500%;max-width:none;height:100%;object-fit:fill}
+.hook-copy{display:flex;flex-direction:column;align-self:stretch;gap:clamp(24px,4svh,44px)}
+.hook-copy .sub{margin-top:24px;max-width:32ch;font-size:clamp(18px,1.5vw,23px);line-height:1.4;color:var(--muted)}
+.notes{display:grid;margin-bottom:24px}
+.notes p{grid-area:1/1;visibility:hidden;max-width:26ch;font-size:clamp(24px,2.5vw,40px);line-height:1.15;letter-spacing:-.025em;font-weight:700}
+.notes p.on{visibility:visible}
+.hook-line{flex:1;display:flex;flex-direction:column}
+.track{--lab:clamp(104px,9.5vw,164px);position:relative;flex:1;display:grid;grid-template-rows:repeat(5,minmax(52px,1fr));gap:6px}
+.seg{display:grid;grid-template-columns:var(--lab) 1fr;min-width:0;border-radius:12px;overflow:hidden;background:var(--raised);color:var(--muted);text-align:left}
+.seg b{display:flex;align-items:center;padding:0 clamp(12px,1.2vw,20px);font-size:clamp(14px,1.2vw,19px);letter-spacing:-.015em}
+.seg[aria-pressed=true] b{background:#2f4a6b;color:var(--text)}
+.lane{position:relative;display:flex;gap:3px;min-width:0;overflow:hidden;opacity:.16;transition:opacity .26s ease}
+.seg.in .lane{opacity:1}
+.lane img,.lane svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lane svg{padding:6px 0;stroke:#8fb8e0;stroke-width:2.2;stroke-linecap:round}
+.lane i{flex:var(--w) 1 0;min-width:0;display:flex;align-items:center;justify-content:center;margin:6px 0;border-radius:6px;background:#3a5f8c;color:var(--text);font-size:clamp(11px,.9vw,15px);font-style:normal;font-weight:700;line-height:1.15;text-align:center;overflow:hidden}
+.head{position:absolute;inset:-10px 0 -10px var(--lab);pointer-events:none}
+.head::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:3px;border-radius:3px;background:var(--accent)}
 
-/* in-page player */
-.modal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;
-  color:var(--paper);background:rgba(8,7,5,.94);place-items:center}
+/* ---------- SERVICES ---------- */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,120px);margin-top:clamp(40px,5vw,80px)}
+.svc h3{font-size:clamp(28px,3.1vw,52px)}
+.svc p{max-width:40ch;margin:20px 0;color:var(--muted);font-size:clamp(17px,1.3vw,20px)}
+.svc strong{display:block;margin-bottom:6px}
+.svc .link{display:inline-block;padding:10px 0}
+
+/* ---------- PROCESS ---------- */
+.say{max-width:24em;font-size:clamp(28px,3.7vw,62px);line-height:1.16;letter-spacing:-.022em;font-weight:700;text-wrap:pretty}
+.say span{color:var(--muted)}
+
+/* ---------- CONTACT ---------- */
+.contact h2{font-size:clamp(50px,9.3vw,168px);line-height:.94;letter-spacing:-.04em}
+.contact>p{max-width:46ch;margin:clamp(24px,3vw,44px) 0;color:var(--muted);font-size:clamp(18px,1.6vw,25px);line-height:1.4}
+.contact .btn-main{width:100%;min-height:clamp(96px,14vw,230px);padding:20px;font-size:clamp(20px,5.9vw,108px);letter-spacing:-.045em}
+
+/* ---------- FOOTER: real footage playing inside the name ---------- */
+footer.wrap{padding-top:var(--space);padding-bottom:36px}
+.mark{position:relative;aspect-ratio:4.9/1;-webkit-mask:url(thumbs/name-mask.webp) center/100% 100%;mask:url(thumbs/name-mask.webp) center/100% 100%}
+.mark video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.35)}
+.mark::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(255,255,255,.2)}
+.who{max-width:62ch;margin-top:36px;color:var(--muted);font-size:17px;line-height:1.5}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 28px;margin-top:28px;color:var(--muted);font-size:16px}
+.foot div{display:flex;flex-wrap:wrap;gap:0 28px}
+.foot a{padding:10px 0}
+.foot>span{padding:10px 0}
+
+/* ---------- PLAYER ---------- */
+.modal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;color:var(--text);background:rgba(4,10,19,.95);place-items:center}
 .modal[open]{display:grid;animation:fade .2s ease}
 .modal::backdrop{background:transparent}
 @keyframes fade{from{opacity:0}}
-.modal-player{width:min(92vw,calc((100vh - 130px)*9/16),428px);width:min(92vw,calc((100dvh - 130px)*9/16),428px);
-  aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+.modal-player{width:min(92vw,calc((100dvh - 130px)*9/16),460px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#000 center/cover}
 .modal-player iframe{display:block;width:100%;height:100%;border:0}
-.modal-close{position:absolute;top:8px;right:12px;width:48px;height:48px;font-size:34px;line-height:1}
-.modal-close:hover{color:var(--ember)}
-
-/* ---------- SERVICES (editorial list, not a feature grid) ---------- */
-.svc{border-top:1px solid var(--line)}
-.svc-row{display:grid;grid-template-columns:40px 1.1fr 1.2fr 170px;gap:24px;align-items:center;
-  padding:30px 6px;border-bottom:1px solid var(--line);transition:background .25s}
-.svc-row:hover{background:var(--ink-2)}
-.idx{font-family:var(--mono);font-size:13px;color:var(--ember)}
-h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2}
-.svc-row h3{font-size:clamp(22px,2.6vw,30px)}
-.svc-row p{color:var(--muted);font-size:15px}
-.price{font-family:var(--mono);font-size:14px;color:var(--ember);text-align:right;transition:color .2s}
-.price:hover{color:var(--paper)}
-.price small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-
-/* ---------- PROCESS ---------- */
-.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.card{border:1px solid var(--line);border-radius:14px;padding:28px;background:var(--ink-2)}
-.proc .idx{margin-bottom:34px}
-.proc h3{margin-bottom:10px}
-.proc p{color:var(--muted);font-size:15px}
-
-/* ---------- ABOUT / QUOTE ---------- */
-.about{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-blockquote{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.2vw,40px);line-height:1.2;letter-spacing:-.01em}
-.sig{margin-top:26px;color:var(--muted);font-size:15px}
-.sig b{color:var(--paper);font-weight:600}
-.stat{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
-.stat:first-child{padding-top:0}
-.stat:last-child{border-bottom:0;padding-bottom:0}
-.stat dt{color:var(--muted)}
-.stat dd{font-family:var(--serif);font-size:24px;font-weight:500;white-space:nowrap}
-
-/* ---------- CTA / CONTACT ---------- */
-.cta{border:1px solid var(--line);border-radius:20px;
-  background:
-   radial-gradient(120% 160% at 80% 0%,rgba(233,162,59,.16),transparent 55%),
-   radial-gradient(120% 160% at 0% 100%,rgba(224,98,58,.14),transparent 55%),
-   var(--ink-2);
-  padding:clamp(40px,6vw,76px) clamp(20px,5vw,76px);text-align:center}
-.cta .tc{justify-content:center}
-.cta h2{font-size:clamp(32px,5.4vw,66px);max-width:none;margin-bottom:22px}
-.cta p{color:var(--muted);max-width:46ch;margin:0 auto 34px;font-size:clamp(16px,1.5vw,18px)}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn-lg{padding:16px 30px;font-size:16px}
-.mail{margin-top:26px;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;align-items:center;font-family:var(--mono);font-size:13px;color:var(--muted)}
-.mail a{color:var(--ember);padding:8px 0}
-.mail button{padding:6px 12px;border:1px solid rgba(244,239,230,.3);border-radius:100px;font-size:12px}
-.mail button:hover{border-color:var(--paper);color:var(--paper)}
-
-/* ---------- FOOTER ---------- */
-footer{border-top:1px solid var(--line);padding:44px 0 48px}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap}
-.foot .logo{font-size:20px}
-.foot-links{display:flex;flex-wrap:wrap;gap:0 26px;font-size:14px;color:var(--muted)}
-.foot-links a{padding:10px 0}
-.foot-links a:hover{color:var(--paper)}
-.copy{border-top:1px solid var(--line);margin-top:24px;padding-top:24px;
-  display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-family:var(--mono)}
-
-/* reveal: only hides content when JS is there to show it again */
-.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.js .reveal.in{opacity:1;transform:none}
+.modal-close{position:absolute;top:12px;right:16px;width:48px;height:48px;font-size:34px;line-height:1}
 
 /* ---------- LANGUAGE GATE ---------- */
 .lang-gate{display:none;position:fixed;inset:0;z-index:2000;place-items:center;padding:20px;text-align:center;
-  background:rgba(8,7,5,.5);-webkit-backdrop-filter:blur(16px) saturate(120%);backdrop-filter:blur(16px) saturate(120%)}
+  /* the real page plays behind, out of focus, and sharpens once a language is picked */
+  background:radial-gradient(420px 300px at 50% 50%,rgba(7,17,31,.62),transparent),rgba(7,17,31,.3);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.lang-gate{background:rgba(7,17,31,.92)}}
+.lang-gate.leaving{display:grid;pointer-events:none;animation:focus-in .65s cubic-bezier(.4,0,.2,1) forwards}
+.leaving .lg-inner{animation:fade .2s ease reverse forwards}
+@keyframes focus-in{to{opacity:0;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}}
 .js[data-lang=""] .lang-gate{display:grid}
 .js[data-lang=""]{overflow:hidden}
-.lg-inner{width:min(390px,100%);padding:44px clamp(20px,6vw,38px);border-radius:22px;
-  background:rgba(20,18,14,.9);border:1px solid var(--line);box-shadow:0 30px 90px rgba(0,0,0,.55);
-  animation:pop .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes pop{from{opacity:0;transform:scale(.94) translateY(8px)}}
-.lg-logo{font-family:var(--serif);font-size:38px;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin-bottom:14px}
-.lg-logo i{font-style:normal;color:var(--ember)}
-.lg-sub{font-family:var(--mono);font-size:13px;color:var(--muted);margin-bottom:28px}
+.lg-inner{width:min(440px,100%)}
+.lg-logo{font-size:52px;font-weight:700;letter-spacing:-.05em;line-height:1.1;margin-bottom:12px}
+.lg-sub{color:var(--muted);margin-bottom:32px}
 .lg-sub span{display:block}
 .lg-btns{display:flex;gap:12px}
-.lg-btns button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  font-size:15px;font-weight:500;padding:14px 12px;border-radius:100px;
-  border:1px solid rgba(244,239,230,.3);transition:transform .15s,border-color .2s}
-.lg-btns button:first-child{background:var(--ember);color:var(--ink);border-color:var(--ember)}
-.lg-btns button:hover{transform:translateY(-2px)}
-.lg-btns button:focus-visible{border-radius:100px}
-.flag{width:22px;height:15px;border-radius:3px;flex:0 0 auto}
+.lg-btns button{flex:1;min-height:64px;border-radius:999px;font-weight:700;font-size:19px;background:var(--text);color:var(--bg)}
+.lg-btns button:focus-visible{border-radius:999px}
+
+/* ---------- HOVER: only where a real pointer exists ---------- */
+@media(hover:hover) and (pointer:fine){
+  .btn-main:hover{background:#ffb95a}
+  .btn-nav:hover,.seg:hover{background:#20344f}
+  .seg[aria-pressed=true]:hover{background:#2f4a6b}
+  .nav-links a:hover,.foot a:hover,.pick button[aria-pressed=false]:hover,.lang button:hover{color:var(--text)}
+  .link:hover{text-decoration-color:currentColor}
+}
 
 /* ---------- RESPONSIVE ---------- */
-@media(max-width:1000px){.gallery{--cols:3}}
 @media(max-width:900px){
-  nav{gap:12px;height:64px}
-  html{scroll-padding-top:64px}
-  .btn-nav{padding:9px 15px;font-size:14px}
-  .menu-btn{display:block}
-  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px;
-    background:var(--ink);border-bottom:1px solid var(--line);padding:14px clamp(20px,5vw,40px) 24px}
+  :root{--head:64px}
+  nav{gap:10px}
+  .menu-btn{display:grid}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);padding:8px var(--pad) 28px;font-size:30px;font-weight:700;letter-spacing:-.03em}
   .nav-links.open{display:flex}
-  .nav-links a{font-size:18px;padding:9px 0;width:100%;color:var(--paper)}
-  .nav-links .lang{margin-top:12px}
-  .lang button{padding:12px 20px;font-size:13px}
-  .about{grid-template-columns:1fr;gap:32px}
-  .proc{grid-template-columns:1fr;gap:16px}
-  .proc .idx{margin-bottom:16px}
-  .svc-row{grid-template-columns:28px 1fr;gap:8px 12px;padding:26px 0}
-  .svc-row:hover{background:none}
-  .svc-row p,.svc-row .price{grid-column:2}
-  .price{text-align:left;padding:6px 0}
-  .section-head{margin-bottom:32px}
+  .nav-links a{padding:10px 0;width:100%;color:var(--text)}
+  .nav-links .lang{margin:12px 0 0 -8px;font-weight:400;letter-spacing:0}
+  .lang button{min-width:48px;font-size:18px}
+  .hero{grid-template-columns:1fr;gap:40px;padding-top:28px}
+  .hero h1{font-size:clamp(52px,17.5vw,132px)}
+  .hero-media{height:auto;min-height:0;max-height:none;width:100%;max-width:480px;aspect-ratio:9/14}
+  .reel{border-radius:16px}
+  .g-own.gallery,.g-client.gallery{grid-template-columns:1fr 1fr}
+  .g-own .work,.g-client .work,.g-own .work:nth-child(-n+3),.g-client .work:nth-child(-n+4){grid-column:span 1}
+  .g-own .work:first-child,.g-client .work:first-child{grid-column:1/-1}
+  .work .clip{border-radius:16px}
+  .work-head{align-items:start;flex-direction:column}
+  .niche{grid-template-columns:1fr;gap:40px}
+  .hook{grid-template-columns:1fr;gap:28px}
+  .hook-copy{display:contents}
+  .track{--lab:104px;grid-template-rows:repeat(5,52px)}
+  .lane i{font-size:0}
+  .hook-copy>:first-child{order:-1}
+  .hook-screen{height:auto;min-height:0;width:100%;max-width:480px}
+  .svc{grid-template-columns:1fr}
 }
-@media(max-width:620px){
-  .gallery{--cols:2;--gap:12px}
-  .cta-actions .btn{width:100%}
-}
-@media(max-width:350px){.btn-nav{display:none}}
+@media(max-width:560px){.duo{grid-template-columns:1fr;gap:44px}}
+@media(max-width:360px){.btn-nav{display:none}}
 @media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -312,134 +304,200 @@ footer{border-top:1px solid var(--line);padding:44px 0 48px}
 <!-- ============ LANGUAGE GATE ============ -->
 <div class="lang-gate" id="langGate" role="dialog" aria-modal="true" aria-labelledby="lgSub">
   <div class="lg-inner">
-    <div class="lg-logo">dino<i>edits</i></div>
+    <div class="lg-logo">dinoedits</div>
     <div class="lg-sub" id="lgSub"><span lang="hr">Odaberi jezik</span><span lang="en">Choose your language</span></div>
     <div class="lg-btns">
-      <button type="button" data-l="hr" lang="hr"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><path fill="#f0f0f0" d="M0 0h30v20H0z"/><path fill="#d81e05" d="M0 0h30v6.67H0z"/><path fill="#12127a" d="M0 13.33h30V20H0z"/><path fill="#fff" d="M11 5h8v9h-8z"/><path fill="#d81e05" d="M11 5h2v2.25h-2zm4 0h2v2.25h-2zm-2 2.25h2V9.5h-2zm4 0h2V9.5h-2zM11 9.5h2v2.25h-2zm4 0h2v2.25h-2zm-2 2.25h2V14h-2zm4 0h2V14h-2z"/></svg>Hrvatski</button>
-      <button type="button" data-l="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#012169" d="M0 0h60v30H0z"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg>English</button>
+      <button type="button" data-l="hr" lang="hr">Hrvatski</button>
+      <button type="button" data-l="en" lang="en">English</button>
     </div>
   </div>
 </div>
 
+<div class="sky" aria-hidden="true"></div>
 <div id="page">
 <a class="skip" href="#top" data-hr="Preskoči na sadržaj">Skip to content</a>
 
-<!-- ============ NAV ============ -->
 <header>
   <nav class="wrap">
-    <a href="#top" class="logo"><img src="favicon.png" alt="" width="30" height="30"><span>dino<i>edits</i></span></a>
+    <a href="#top" class="logo"><img src="favicon.png" alt="" width="32" height="32"><span>dinoedits</span></a>
     <div class="nav-links" id="navlinks">
       <a href="#work" data-hr="Radovi">Work</a>
       <a href="#services" data-hr="Usluge">Services</a>
       <a href="#process" data-hr="Proces">Process</a>
-      <a href="#contact" data-hr="Kontakt">Contact</a>
       <div class="lang" role="group" aria-label="Language / Jezik"><button type="button" data-l="hr" aria-label="Hrvatski">HR</button><button type="button" data-l="en" aria-label="English">EN</button></div>
     </div>
-    <a href="#contact" class="btn btn-primary btn-nav" data-hr="Dogovori poziv">Book a call</a>
-    <button type="button" class="menu-btn" id="menubtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <a href="#contact" class="btn btn-nav" data-hr="Kontakt">Contact</a>
+    <button type="button" class="menu-btn" id="menubtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
   </nav>
 </header>
 
 <main id="top" tabindex="-1">
 
 <!-- ============ HERO ============ -->
-<section class="hero" id="reel">
-  <div class="wrap">
-    <div class="hero-top">
-      <div>
-        <div class="tc">REC · short-form video editor</div>
-        <h1 data-hr="Montaža koja <em>drži pažnju.</em>">Edits that earn the <em>watch.</em></h1>
-      </div>
-      <p class="hero-lede" data-hr="Ja sam Dino, video editor specijaliziran za <strong>short-form</strong>, uz YouTube i brand videe. Za ljude koji radije snimaju nego sjede u timelineu u 2 ujutro.">I'm Dino, a video editor specialising in <strong>short-form</strong>, plus YouTube and brand films. For people who'd rather create than sit in a timeline at 2am.</p>
-    </div>
+<div class="wrap hero">
+  <div class="hero-in">
+    <h1 data-hr="Montaža koja drži pažnju.">Edits that earn the watch.</h1>
+    <p data-hr="Ja sam Dino. Montiram Reels, TikTok i Shorts te duge videe za YouTube.">I'm Dino. I edit Reels, TikToks and Shorts, plus long-form for YouTube.</p>
+    <a href="https://ig.me/m/dino.render" target="_blank" rel="noopener" class="btn btn-main" data-hr="Dogovori poziv na Instagramu">Book a call on Instagram</a>
+  </div>
+  <div class="hero-media">
+    <a class="hero-clip" data-play href="https://youtube.com/shorts/lIb9-5Mpdck" target="_blank" rel="noopener">
+      <video class="amb" src="clips/hero.mp4" poster="thumbs/hero.webp" muted loop playsinline autoplay aria-hidden="true" tabindex="-1"></video>
+      <span><b data-hr="Ovo je počelo kao glasovna snimka.">This started as a voice recording.</b><i style="font-style:normal" data-hr="Pogledaj sa zvukom">Watch it with sound</i></span>
+    </a>
+    <button type="button" class="round" id="motion" aria-pressed="false" aria-label="Pause moving clips"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+  </div>
+</div>
 
-    <!-- SHOWREEL: YouTube loads only after a click. Change data-yt and thumbs/showreel.webp to swap it. -->
+<!-- ============ SHOWREEL ============ YouTube loads only after a click. Change data-yt and clips/showreel.mp4 to swap it. -->
+<div class="zoom" id="reel">
+  <div class="zoom-pin">
+    <h2 class="zoom-h">Showreel.</h2>
     <div class="reel" id="showreel" data-yt="DKD_qQZaQEk">
-      <button type="button"><img src="thumbs/showreel.webp" alt="" width="1280" height="720" fetchpriority="high"><span class="play" data-hr="Pusti showreel">Play showreel</span></button>
+      <button type="button"><video class="amb" src="clips/showreel.mp4" poster="thumbs/showreel.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="cue" data-hr="Pusti showreel sa zvukom">Play the showreel with sound</span></button>
       <noscript><iframe src="https://www.youtube-nocookie.com/embed/DKD_qQZaQEk" title="dinoedits showreel" allowfullscreen></iframe></noscript>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WHO IT'S FOR ============ -->
+<section id="for">
+  <div class="wrap niche">
+    <div>
+      <h2 data-hr="Moja specijalnost: biznis i fitness.">I specialise in business and fitness.</h2>
+      <p class="sub" data-hr="Najviše montiram talking head videe: ti pričaš u kameru, a ja se pobrinem da ljudi gledaju do kraja.">Mostly talking-head videos. You speak to the camera, and I edit it so people keep watching.</p>
+      <a class="btn btn-main" href="https://ig.me/m/dino.render" target="_blank" rel="noopener" data-hr="Dogovori poziv na Instagramu">Book a call on Instagram</a>
+    </div>
+    <div class="duo">
+      <div>
+        <a class="hero-clip" href="https://youtube.com/shorts/lEDnnbfhtck" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><video class="amb" src="clips/lEDnnbfhtck.mp4" poster="thumbs/lEDnnbfhtck.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+        <h3 data-hr="Biznis coachevi">Business coaches</h3>
+        <p data-hr="Ti objasniš svoju ponudu ili ideju. Ja dodam titlove, grafike i brojke da se lako prati.">You explain your offer or idea. I add captions, graphics and numbers that make it easy to follow.</p>
+        <a class="link" href="https://youtube.com/shorts/lEDnnbfhtck" target="_blank" rel="noopener" data-hr="Pogledaj moj projekt">Watch my own project</a>
+      </div>
+      <div>
+        <a class="hero-clip" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><video class="amb" src="clips/JtMWVcCQYZs.mp4" poster="thumbs/JtMWVcCQYZs.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+        <h3 data-hr="Fitness treneri">Fitness coaches</h3>
+        <p data-hr="Talking head videi, prikazi vježbi i savjeti za trening. Istaknem mišić i ono što želiš poručiti.">Talking heads, exercise demos and training tips. I highlight the muscle and the point you're making.</p>
+        <a class="link" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener" data-hr="Pogledaj video za klijenticu">Watch a client video</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ MARQUEE ============ -->
-<div class="strip">
-  <div class="strip-row"><span><em style="font-style:normal">Short-form</em><b>/</b><em style="font-style:normal">YouTube long-form</em><b>/</b><em style="font-style:normal">Brand films</em><b>/</b><em style="font-style:normal">Color grade</em><b>/</b><em style="font-style:normal">Sound design</em><b>/</b><em style="font-style:normal">Motion graphics</em><b>/</b><em style="font-style:normal">Subtitles</em><b>/</b></span><span aria-hidden="true"><em style="font-style:normal">Short-form</em><b>/</b><em style="font-style:normal">YouTube long-form</em><b>/</b><em style="font-style:normal">Brand films</em><b>/</b><em style="font-style:normal">Color grade</em><b>/</b><em style="font-style:normal">Sound design</em><b>/</b><em style="font-style:normal">Motion graphics</em><b>/</b><em style="font-style:normal">Subtitles</em><b>/</b></span></div>
-</div>
-
-<!-- ============ WORK / GALLERY ============ -->
+<!-- ============ WORK ============ two groups, own projects open first. To add a video, copy one block into the
+     right group, change the YouTube ID in href, save a 540x960 image as thumbs/THE_ID.webp and a short silent
+     clip as clips/THE_ID.mp4 (without the clip, the image simply stays still) -->
 <section id="work">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <div class="tc" data-hr="Portfolio">Selected work</div>
-        <h2 data-hr="Nedavni radovi.">Recent edits.</h2>
+    <div class="work-head">
+      <h2 data-hr="Nedavni radovi.">Recent edits.</h2>
+      <div class="pick" role="group" aria-label="Work / Radovi">
+        <button type="button" data-show="own" aria-pressed="true" data-hr="Vlastiti projekti">Own projects</button>
+        <button type="button" data-show="client" aria-pressed="false" data-hr="Za klijente">Client work</button>
       </div>
-      <p data-hr="Radovi za klijente i vlastiti projekti. Klikni na bilo koji i pogledaj ga ovdje.">Client work and my own projects. Pick any one to watch it right here.</p>
     </div>
+    <div id="groups" data-show="own">
+      <h3 class="group-h g-own" data-hr="Vlastiti projekti">Own projects</h3>
+      <div class="gallery g-own">
+        <a class="work" href="https://youtube.com/shorts/lIb9-5Mpdck" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/lIb9-5Mpdck.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Od zvuka do videa">Audio to video</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/YA3mI5WZUuA" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/YA3mI5WZUuA.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Softver za montažu">Editing software</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/lEDnnbfhtck" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/lEDnnbfhtck.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Talking head, novi stil">Talking head, new style</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/lc8FulmUH1E" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/lc8FulmUH1E.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Podcast, vježba">Podcast practice cut</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/Dvvbg9_hPLo" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/Dvvbg9_hPLo.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Kako nastaju hookovi">How hooks are built</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/L7G5W4RZWuc" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/L7G5W4RZWuc.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Kako gradim hookove 1">How I build hooks 1</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/iEDHjh0YTIo" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/iEDHjh0YTIo.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Kako gradim hookove 2">How I build hooks 2</span>
+        </a>
+      </div>
+      <h3 class="group-h g-client" data-hr="Radovi za klijente">Client work</h3>
+      <div class="gallery g-client">
+        <a class="work" href="https://youtube.com/shorts/_tBPbz8iu1w" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/_tBPbz8iu1w.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Talking head s grafikama">Talking head with graphics</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/tQerQTge_NM" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/tQerQTge_NM.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Bez junk volumena">No junk volume</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/gEsdT_xA8rY" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/gEsdT_xA8rY.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Praćenje TDEE-a">Tracking your TDEE</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/JgV3fBhUVD4" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/JgV3fBhUVD4.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Trening gluteusa">Glute training</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/JtMWVcCQYZs.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Savjeti za čučanj">Squat tips</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/JQpktnxH5h4" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/JQpktnxH5h4.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Brzi savjet">Quick tip</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/PPR-Gqudso0" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/PPR-Gqudso0.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Zašto ne osjetimo gluteus">Why you don't feel your glutes</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/LeWdPIDwZ4Y" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/LeWdPIDwZ4Y.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Peptidi">Peptides</span>
+        </a>
+        <a class="work" href="https://youtube.com/shorts/cJv1lnUYUNU" target="_blank" rel="noopener">
+          <span class="clip"><img src="thumbs/cJv1lnUYUNU.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></span>
+          <span class="ttl" data-hr="Nakon 30.">After 30</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- GALLERY: to add a video, copy one block, change the YouTube ID in href,
-         and save a 540x960 image as thumbs/THE_ID.webp -->
-    <div class="gallery">
-      <a class="work" href="https://youtube.com/shorts/Dvvbg9_hPLo" target="_blank" rel="noopener">
-        <img src="thumbs/Dvvbg9_hPLo.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Kako nastaju hookovi">How hooks are built</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/YA3mI5WZUuA" target="_blank" rel="noopener">
-        <img src="thumbs/YA3mI5WZUuA.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Softver za montažu">Editing software</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/_tBPbz8iu1w" target="_blank" rel="noopener">
-        <img src="thumbs/_tBPbz8iu1w.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Talking head s grafikama">Talking head with graphics</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/tQerQTge_NM" target="_blank" rel="noopener">
-        <img src="thumbs/tQerQTge_NM.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Bez junk volumena">No junk volume</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/lc8FulmUH1E" target="_blank" rel="noopener">
-        <img src="thumbs/lc8FulmUH1E.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Podcast, vježba">Podcast practice cut</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/gEsdT_xA8rY" target="_blank" rel="noopener">
-        <img src="thumbs/gEsdT_xA8rY.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Praćenje TDEE-a">Tracking your TDEE</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/JgV3fBhUVD4" target="_blank" rel="noopener">
-        <img src="thumbs/JgV3fBhUVD4.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Trening gluteusa">Glute training</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/JtMWVcCQYZs" target="_blank" rel="noopener">
-        <img src="thumbs/JtMWVcCQYZs.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Savjeti za čučanj">Squat tips</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/JQpktnxH5h4" target="_blank" rel="noopener">
-        <img src="thumbs/JQpktnxH5h4.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Brzi savjet">Quick tip</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/PPR-Gqudso0" target="_blank" rel="noopener">
-        <img src="thumbs/PPR-Gqudso0.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Zašto ne osjetimo gluteus">Why you don't feel your glutes</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/LeWdPIDwZ4Y" target="_blank" rel="noopener">
-        <img src="thumbs/LeWdPIDwZ4Y.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Peptidi">Peptides</span>
-      </a>
-      <a class="work" href="https://youtube.com/shorts/cJv1lnUYUNU" target="_blank" rel="noopener">
-        <img src="thumbs/cJv1lnUYUNU.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        <span class="vplay" aria-hidden="true"></span>
-        <span class="ttl" data-hr="Nakon 30.">After 30</span>
-      </a>
+<!-- ============ HOOK, STAGE BY STAGE ============ clips/hook.mp4 holds the five stages side by side -->
+<section id="hook">
+  <div class="wrap hook">
+    <div class="hook-screen"><video id="hookv" src="clips/hook.mp4" muted playsinline preload="none" poster="thumbs/hook.webp" aria-hidden="true" tabindex="-1"></video></div>
+    <div class="hook-copy">
+      <div>
+        <h2 data-hr="Kako gradim hook.">How I build a hook.</h2>
+        <p class="sub" data-hr="Istih pet sekundi u svakoj fazi montaže. Odaberi sloj i pogledaj što dodaje.">The same five seconds at every stage of the edit. Pick a layer to see what it adds.</p>
+      </div>
+      <div class="hook-line">
+        <div class="notes" id="notes">
+          <p class="on" data-hr="Snimka onakva kakvu dobijem.">The clip the way it reaches me.</p>
+          <p data-hr="Krupniji kadar i color grade.">A tighter frame and a colour grade.</p>
+          <p data-hr="Titlovi koji prate svaku riječ.">Captions that follow every word.</p>
+          <p data-hr="Grafike koje pokazuju ono o čemu se govori.">Graphics that show what's being said.</p>
+          <p data-hr="Glazba i efekti. Pojačaj zvuk.">Music and sound effects. Turn it up.</p>
+        </div>
+        <div class="track" id="track" role="group" aria-label="Stages / Faze">
+          <button type="button" class="seg in" aria-pressed="true"><b data-hr="Sirovo">Raw</b><span class="lane" aria-hidden="true"><img src="thumbs/track-raw.webp" width="1430" height="160" loading="lazy" alt=""></span></button>
+          <button type="button" class="seg" aria-pressed="false"><b data-hr="Boja">Colour</b><span class="lane" aria-hidden="true"><img src="thumbs/track-colour.webp" width="1430" height="160" loading="lazy" alt=""></span></button>
+          <button type="button" class="seg" aria-pressed="false"><b data-hr="Tekst">Text</b><span class="lane" aria-hidden="true"><i style="--w:2">This course</i><i style="--w:4">creators went</i><i style="--w:4">from 0</i><i style="--w:5">to 30k</i><i style="--w:1"></i><i style="--w:3">and more</i><i style="--w:3">by using</i><i style="--w:3">Skool alone</i></span></button>
+          <button type="button" class="seg" aria-pressed="false"><b data-hr="Animacije">Animation</b><span class="lane" aria-hidden="true"><img src="thumbs/track-graphics.webp" width="1430" height="160" loading="lazy" alt=""></span></button>
+          <button type="button" class="seg" aria-pressed="false"><b data-hr="Zvuk">Sound</b><span class="lane" aria-hidden="true"><svg viewBox="0 0 520 100" preserveAspectRatio="none" fill="none"><path vector-effect="non-scaling-stroke" d="M2 45V55M6 44V56M10 34V66M14 28V72M18 26V74M22 24V76M26 29V71M30 43V57M34 44V56M38 44V56M42 30V70M46 31V69M50 32V68M54 38V62M58 47V53M62 46V54M66 44V56M70 33V67M74 28V72M78 26V74M82 32V68M86 34V66M90 33V67M94 33V67M98 45V55M102 46V54M106 48V52M110 44V56M114 33V67M118 32V68M122 37V63M126 40V60M130 39V61M134 33V67M138 33V67M142 4V96M146 22V78M150 18V82M154 37V63M158 28V72M162 31V69M166 23V77M170 20V80M174 23V77M178 19V81M182 29V71M186 28V72M190 30V70M194 26V74M198 32V68M202 33V67M206 43V57M210 47V53M214 33V67M218 35V65M222 35V65M226 36V64M230 46V54M234 48V52M238 48V52M242 33V67M246 28V72M250 27V73M254 28V72M258 33V67M262 35V65M266 41V59M270 48V52M274 48V52M278 46V54M282 46V54M286 35V65M290 36V64M294 38V62M298 40V60M302 43V57M306 44V56M310 40V60M314 39V61M318 40V60M322 41V59M326 42V58M330 48V52M334 36V64M338 42V58M342 42V58M346 43V57M350 44V56M354 33V67M358 30V70M362 32V68M366 31V69M370 32V68M374 39V61M378 37V63M382 38V62M386 39V61M390 42V58M394 48V52M398 48V52M402 26V74M406 31V69M410 34V66M414 36V64M418 39V61M422 38V62M426 37V63M430 40V60M434 44V56M438 37V63M442 41V59M446 41V59M450 45V55M454 48V52M458 45V55M462 47V53M466 45V55M470 38V62M474 39V61M478 40V60M482 40V60M486 40V60M490 43V57M494 45V55M498 44V56M502 43V57M506 36V64M510 36V64M514 38V62M518 42V58"/></svg></span></button>
+          <div class="head" id="playhead"></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -447,32 +505,19 @@ footer{border-top:1px solid var(--line);padding:44px 0 48px}
 <!-- ============ SERVICES ============ -->
 <section id="services">
   <div class="wrap">
-    <div class="section-head reveal">
+    <h2 data-hr="Što montiram.">What I edit.</h2>
+    <div class="svc">
       <div>
-        <div class="tc" data-hr="Što montiram">What I cut</div>
-        <h2 data-hr="Odaberi format, montažu prepusti meni.">Pick the format. I'll handle the edit.</h2>
+        <h3 data-hr="Reels, TikTok i Shorts">Reels, TikTok and Shorts</h3>
+        <p data-hr="Hookovi, titlovi, sound design i ritam. Montirano za okomiti ekran od prvog kadra.">Hooks, captions, sound design and pacing. Cut for a vertical screen from the first frame.</p>
+        <strong data-hr="Gotovo za 48 sati">Back to you in 48 hours</strong>
+        <a class="link" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="Pitaj za cijenu na Instagramu">Ask for a price on Instagram</a>
       </div>
-      <p data-hr="Svaki projekt je drugačiji, pa cijena ovisi o materijalu, duljini i roku. Pošalji DM i javim ti se s ponudom, obično unutar jednog dana.">Every project is different, so the price depends on your footage, length and deadline. DM me and I'll reply with a quote, usually within a day.</p>
-    </div>
-
-    <div class="svc reveal">
-      <div class="svc-row">
-        <div class="idx">01</div>
-        <h3>Short-form / Reels</h3>
-        <p data-hr="Hookovi, titlovi, sound design i ritam za Reels, TikTok i Shorts. Montirano za okomiti ekran od prvog kadra.">Hooks, captions, sound design and pacing for Reels, TikTok and Shorts. Cut for a vertical screen from the first frame.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>rok 48 h</small>">DM for price →<small>48h turnaround</small></a>
-      </div>
-      <div class="svc-row">
-        <div class="idx">02</div>
-        <h3>YouTube long-form</h3>
-        <p data-hr="Struktura priče, B-roll, motion grafike i tempo koji zadržava gledatelja, za videe od 8 do 20 minuta.">Story structure, B-roll, motion graphics and retention edits for 8 to 20 minute videos.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>3 do 5 dana</small>">DM for price →<small>3 to 5 days</small></a>
-      </div>
-      <div class="svc-row">
-        <div class="idx">03</div>
-        <h3 data-hr="Brand i founder videi">Brand &amp; founder films</h3>
-        <p data-hr="Filmska montaža s color gradeom i obradom zvuka, za web, oglase i lansiranja.">Polished, cinematic cuts with grade and sound for sites, ads and launches.</p>
-        <a class="price" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="DM za cijenu →<small>rok po dogovoru</small>">DM for price →<small>scoped per project</small></a>
+      <div>
+        <h3 data-hr="Dugi videi za YouTube">YouTube long-form</h3>
+        <p data-hr="Struktura priče, B-roll, motion grafike i tempo koji zadržava gledatelja, za videe od 8 do 20 minuta.">Story structure, B-roll, motion graphics and pacing that keeps people watching, for 8 to 20 minute videos.</p>
+        <strong data-hr="Gotovo za 3 do 5 dana">Back to you in 3 to 5 days</strong>
+        <a class="link" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="Pitaj za cijenu na Instagramu">Ask for a price on Instagram</a>
       </div>
     </div>
   </div>
@@ -481,76 +526,30 @@ footer{border-top:1px solid var(--line);padding:44px 0 48px}
 <!-- ============ PROCESS ============ -->
 <section id="process">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <div class="tc" data-hr="Kako radimo">How it runs</div>
-        <h2 data-hr="Jednostavna suradnja. Uvijek na vrijeme.">Simple to work with. On time, every time.</h2>
-      </div>
-      <p data-hr="Bez agencije i posrednika. Razgovaraš izravno s osobom koja montira tvoj video.">No agency layers, no ghosting. You talk directly to the person cutting your video.</p>
-    </div>
-    <div class="proc">
-      <div class="card reveal"><div class="idx" data-hr="01 / POŠALJI">01 / SEND</div><h3 data-hr="Pošalji materijal">Drop the footage</h3><p data-hr="Pošalji sirove snimke i kratki brief: čemu video služi, kakav vibe želiš i reference koje ti se sviđaju.">Send raw files and a one-line brief: what it's for, the vibe, and any references you love.</p></div>
-      <div class="card reveal"><div class="idx" data-hr="02 / MONTAŽA">02 / CUT</div><h3 data-hr="Prva verzija za par dana">First cut in days</h3><p data-hr="Montiram, radim color grade i sound design, pa ti šaljem privatni link za pregled.">I edit, grade and sound-design the whole thing, then send you a private review link.</p></div>
-      <div class="card reveal"><div class="idx" data-hr="03 / ISPORUKA">03 / SHIP</div><h3 data-hr="Dvije runde izmjena">Two rounds of changes</h3><p data-hr="Ti ostaviš komentare, ja doradim. Dobiješ finalne datoteke u svim formatima koje trebaš, spremne za objavu.">You leave notes, I refine. You get final files in every format you need, ready to post.</p></div>
-    </div>
+    <h2 class="group-h" data-hr="Kako radimo">How it works</h2>
+    <p class="say" data-hr="Pošalji mi sirove snimke i kratki brief. <span>Montiram, radim color grade i zvuk pa ti šaljem privatni link. Ti ostaviš komentare, ja doradim, do dvije runde.</span> Dobiješ finalne datoteke spremne za objavu.">Send me the raw files and a short brief. <span>I edit, grade and do the sound, then send you a private link. You leave notes and I make the changes, up to two rounds.</span> You get final files, ready to post.</p>
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
-<section id="about">
-  <div class="wrap about">
-    <div class="reveal">
-      <div class="tc" data-hr="Zašto dinoedits">Why dinoedits</div>
-      <blockquote data-hr="Većina videa izgubi gledatelje u prvih nekoliko sekundi. Moj posao je da ih <em>tvoj zadrži.</em> Svaki rez, titl i beat mora zaslužiti sljedeći.">Most videos lose people in the first few seconds. My job is to make sure <em>yours doesn't.</em> Every cut, caption and beat has to earn the next one.</blockquote>
-      <p class="sig"><b>Dino</b>, <span data-hr="editor iza dinoedits">the editor behind dinoedits</span></p>
-    </div>
-    <dl class="card reveal">
-      <div class="stat"><dt data-hr="Isporučenih videa">Videos delivered</dt><dd>50+</dd></div>
-      <div class="stat"><dt data-hr="Rok za short-form">Short-form turnaround</dt><dd>48 h</dd></div>
-      <div class="stat"><dt data-hr="Izmjene u cijeni">Revisions included</dt><dd data-hr="2 runde">2 rounds</dd></div>
-      <div class="stat"><dt data-hr="Klijenti koji se vraćaju">Repeat clients</dt><dd>100%</dd></div>
-    </dl>
-  </div>
-</section>
-
-<!-- ============ CTA / CONTACT ============ -->
+<!-- ============ CONTACT ============ -->
 <section id="contact">
-  <div class="wrap">
-    <div class="cta reveal">
-      <div class="tc" data-hr="Javi se">Let's roll</div>
-      <h2 data-hr="Imaš snimke? Idemo ih montirati.">Got footage? Let's cut it.</h2>
-      <p data-hr="Reci mi što radiš i kad ti odgovara poziv. Javim se s planom, cijenom i datumom početka, obično unutar jednog dana.">Tell me what you're making and when you're free to talk. I'll reply with a plan, a price and a start date, usually within a day.</p>
-      <div class="cta-actions">
-        <a class="btn btn-primary btn-lg"
-          href="mailto:dino@dinoedits.com?subject=Book%20a%20call&amp;body=Hi%20Dino%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%20call.%0D%0A%0D%0AWhat%20I%27m%20making%3A%20%0D%0ADeadline%3A%20%0D%0ALink%20to%20footage%20or%20references%3A%20%0D%0ATimes%20that%20work%20for%20me%3A%20"
-          data-hr-href="mailto:dino@dinoedits.com?subject=Dogovor%20za%20poziv&amp;body=Bok%20Dino%2C%0D%0A%0D%0A%C5%BEelim%20dogovoriti%20poziv.%0D%0A%0D%0A%C5%A0to%20radim%3A%20%0D%0ARok%3A%20%0D%0ALink%20na%20snimke%20ili%20reference%3A%20%0D%0ATermini%20koji%20mi%20odgovaraju%3A%20"
-          data-hr="Dogovori poziv mailom">Book a call by email</a>
-        <a class="btn btn-ghost btn-lg" href="https://instagram.com/dino.render" target="_blank" rel="noopener" data-hr="Piši mi na Instagram">Message on Instagram</a>
-      </div>
-      <div class="mail"><a href="mailto:dino@dinoedits.com">dino@dinoedits.com</a><button type="button" id="copyMail" aria-live="polite" data-hr="Kopiraj">Copy</button></div>
-    </div>
+  <div class="wrap contact">
+    <h2 data-hr="Imaš snimke? Idemo ih montirati.">Got footage? Let's cut it.</h2>
+    <p data-hr="Pošalji mi poruku: što radiš i kad ti odgovara poziv. Obično odgovorim unutar jednog dana, s planom i cijenom.">Send me a message with what you're making and when you're free to talk. I usually reply within a day, with a plan and a price.</p>
+    <a class="btn btn-main" href="https://ig.me/m/dino.render" target="_blank" rel="noopener" data-hr="Dogovori poziv na Instagramu">Book a call on Instagram</a>
   </div>
 </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <a href="#top" class="logo"><span>dino<i>edits</i></span></a>
-      <div class="foot-links">
-        <a href="#work" data-hr="Radovi">Work</a>
-        <a href="#services" data-hr="Usluge">Services</a>
-        <a href="#process" data-hr="Proces">Process</a>
-        <a href="https://instagram.com/dino.render" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:dino@dinoedits.com">Email</a>
-      </div>
-    </div>
-    <div class="copy">
-      <span>© <span id="year">2026</span> dinoedits</span>
-      <span data-hr="Napravljeno da se gleda.">Built to be watched.</span>
-    </div>
+<footer class="wrap">
+  <div class="mark" role="img" aria-label="dinoedits">
+    <video class="amb" src="clips/wordmark.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <p class="who" data-hr="DinoEdits je servis za montažu videa koji vodi Dino: talking head i kratki videi za biznis i fitness coacheve te dugi videi za YouTube.">DinoEdits is a video editing service run by Dino: talking-head and short-form videos for business and fitness coaches, plus YouTube long-form.</p>
+  <div class="foot">
+    <span>© <span id="year">2026</span> dinoedits</span>
+    <div><a href="https://instagram.com/dino.render" target="_blank" rel="noopener">Instagram @dino.render</a><a href="https://www.youtube.com/@DinoEditsReal" target="_blank" rel="noopener">YouTube @DinoEditsReal</a></div>
   </div>
 </footer>
 </div>
@@ -564,7 +563,73 @@ footer{border-top:1px solid var(--line);padding:44px 0 48px}
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!!(navigator.connection&&navigator.connection.saveData);
 $('#year').textContent=new Date().getFullYear();
+const go=v=>v.play().catch(()=>{});
+
+// ---------- silent background clips: play only while on screen ----------
+let paused=calm;
+const seen=new Set();
+const ambIO=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:i})=>{
+  i?seen.add(v):seen.delete(v);i&&!paused?go(v):v.pause();
+}));
+function setPaused(p){
+  paused=p;root.classList.toggle('paused',p);$('#motion').setAttribute('aria-pressed',p);
+  seen.forEach(v=>p?v.pause():go(v));hook.sync();
+}
+$('#motion').addEventListener('click',()=>setPaused(!paused));
+
+// ---------- hook, stage by stage ----------
+const hook=(()=>{
+  const v=$('#hookv'),segs=$$('.seg'),notes=$$('#notes p'),head=$('#playhead');
+  let s=0,auto=true,vis=false,raf=0;
+  const draw=()=>{head.style.transform=`translateX(${v.duration?v.currentTime/v.duration*100:0}%)`;};
+  const tick=()=>{draw();raf=v.paused?0:requestAnimationFrame(tick);};
+  function stage(n){
+    s=n;v.style.transform=`translateX(${-20*n}%)`;
+    segs.forEach((b,i)=>{b.setAttribute('aria-pressed',i===n);b.classList.toggle('in',i<=n);});
+    notes.forEach((p,i)=>p.classList.toggle('on',i===n));draw();
+  }
+  function sync(){if(vis&&(!paused||!auto))go(v);else v.pause();}
+  v.addEventListener('play',()=>{if(!raf)tick();});
+  v.addEventListener('ended',()=>{if(auto)stage((s+1)%5);v.currentTime=0;sync();});
+  segs.forEach((b,i)=>b.addEventListener('click',()=>{
+    auto=false;stage(i);v.muted=i!==4;v.volume=.7;   // sound only after someone picks the Sound stage
+    if(i===4)v.currentTime=0;sync();
+  }));
+  new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(!vis)v.muted=true;else if(!auto&&s===4)stage(3);sync();},{threshold:.3}).observe(v.parentNode);
+  return{sync};
+})();
+$$('.amb').forEach(v=>ambIO.observe(v));
+if(calm)setPaused(true);
+
+// ---------- cards: play a short silent preview ----------
+function preview(a,on){
+  const id=a.dataset.id;let v=a.querySelector('video');
+  if(on){
+    if(!v){v=document.createElement('video');v.muted=v.loop=v.playsInline=true;v.src=`clips/${id}.mp4`;
+      v.addEventListener('playing',()=>v.classList.add('on'));a.querySelector('.clip').append(v);}
+    go(v);
+  }else if(v){v.pause();v.classList.remove('on');}
+}
+const works=$$('.work');
+works.forEach(a=>a.dataset.id=a.pathname.split('/').pop());
+if(matchMedia('(hover:hover)').matches){
+  works.forEach(a=>{
+    a.addEventListener('pointerenter',()=>preview(a,true));a.addEventListener('pointerleave',()=>preview(a,false));
+    a.addEventListener('focus',()=>{if(!calm)preview(a,true);});a.addEventListener('blur',()=>preview(a,false));
+  });
+}else{ // on phones: a card plays once you settle on it, and just pauses when you move on
+  const near=new Set();let wait=0;
+  const settle=()=>works.forEach(a=>{
+    const v=a.querySelector('video');
+    if(near.has(a)&&!paused)preview(a,true);else if(v)v.pause();
+  });
+  const later=()=>{clearTimeout(wait);wait=setTimeout(settle,180);};
+  const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?near.add(e.target):near.delete(e.target));later();},{rootMargin:'-35% 0px -35% 0px'});
+  works.forEach(a=>io.observe(a));
+  addEventListener('scroll',()=>later(),{passive:true});
+}
 
 // ---------- YouTube, loaded only on click ----------
 function player(id,title,extra=''){
@@ -576,56 +641,69 @@ function player(id,title,extra=''){
 }
 const reel=$('#showreel');
 reel.querySelector('button').addEventListener('click',()=>{
+  ambIO.unobserve(reel.querySelector('video'));seen.delete(reel.querySelector('video'));
   const f=player(reel.dataset.yt,'dinoedits showreel');reel.replaceChildren(f);f.focus();
 });
 
-const modal=$('#modal');
-$$('.work').forEach(a=>a.addEventListener('click',e=>{
+const modal=$('#modal'),box=$('#player');
+[...works,...$$('.hero-clip'),...$$('.duo .link')].forEach(a=>a.addEventListener('click',e=>{
   if(e.ctrlKey||e.metaKey||e.shiftKey)return; // let people open YouTube in a new tab
   e.preventDefault();
-  const id=a.pathname.split('/').pop();
-  $('#player').replaceChildren(player(id,a.querySelector('.ttl').textContent,`&loop=1&playlist=${id}`));
+  const id=a.pathname.split('/').pop(),from=(a.querySelector('.clip')||a.closest('.duo>div')?.querySelector('.hero-clip')||a).getBoundingClientRect();
+  box.style.backgroundImage=`url(thumbs/${id}.webp)`;
+  box.replaceChildren(player(id,(a.querySelector('.ttl')||a.querySelector('b')||a.closest('div').querySelector('h3')).textContent,`&loop=1&playlist=${id}`));
   root.style.overflow='hidden';modal.showModal();
+  if(e.detail&&!calm){ // mouse or touch: the player grows out of the card. Keyboard: opens at once.
+    const to=box.getBoundingClientRect();
+    box.animate([{transform:`translate(${from.x+from.width/2-to.x-to.width/2}px,${from.y+from.height/2-to.y-to.height/2}px) scale(${from.width/to.width})`},{transform:'none'}],{duration:280,easing:'cubic-bezier(.23,1,.32,1)'});
+  }
 }));
-modal.addEventListener('close',()=>{$('#player').replaceChildren();root.style.overflow='';});
-modal.addEventListener('click',e=>{if(e.target===modal)modal.close();});
-$('#modalClose').addEventListener('click',()=>modal.close());
+const tidy=()=>{box.replaceChildren();root.style.overflow='';};
+const shut=()=>{tidy();modal.close();}; // empty it first, so the sound stops at once
+modal.addEventListener('close',()=>{if(!modal.open)tidy();}); // a late event must not empty the next video
+modal.addEventListener('cancel',tidy);
+modal.addEventListener('click',e=>{if(e.target===modal)shut();});
+$('#modalClose').addEventListener('click',shut);
+
+// ---------- own projects / client work ----------
+$$('.pick button').forEach(b=>b.addEventListener('click',()=>{
+  $('#groups').dataset.show=b.dataset.show;
+  $$('.pick button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+
+// ---------- menu links glide to their section; normal scrolling is left alone ----------
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a||calm||!e.detail)return;
+  root.style.scrollBehavior='smooth';setTimeout(()=>{root.style.scrollBehavior='';},900);
+});
 
 // ---------- mobile menu ----------
 const mb=$('#menubtn'),nl=$('#navlinks');
-function menu(open){nl.classList.toggle('open',open);mb.setAttribute('aria-expanded',open);mb.textContent=open?'✕':'☰';}
+function menu(open){nl.classList.toggle('open',open);mb.setAttribute('aria-expanded',open);mb.querySelector('path').setAttribute('d',open?'M6 6l12 12M18 6L6 18':'M4 8h16M4 16h16');}
 mb.addEventListener('click',()=>menu(!nl.classList.contains('open')));
 nl.addEventListener('click',e=>{if(e.target.closest('a'))menu(false);});
 document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nl.classList.contains('open')){menu(false);mb.focus();}});
 
-// ---------- copy email ----------
-const cm=$('#copyMail');
-cm.addEventListener('click',async()=>{
-  const hr=root.lang==='hr';let msg=hr?'Kopirano':'Copied';
-  try{await navigator.clipboard.writeText('dino@dinoedits.com');}
-  catch(e){getSelection().selectAllChildren($('.mail a'));msg='Ctrl+C';}
-  cm.textContent=msg;setTimeout(()=>{cm.textContent=root.lang==='hr'?'Kopiraj':'Copy';},2000);
-});
-
-// ---------- scroll reveal ----------
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
-$$('.reveal').forEach(el=>io.observe(el));
-
 // ---------- language (HR / EN) ----------
 const tr=$$('[data-hr]').map(el=>({el,en:el.innerHTML,hr:el.dataset.hr}));
-const links=$$('[data-hr-href]').map(el=>({el,en:el.getAttribute('href'),hr:el.dataset.hrHref}));
-const titles={en:document.title,hr:'dinoedits | Short-form video editor'};
+const titles={en:document.title,hr:'DinoEdits | Montaža videa za biznis i fitness coacheve'};
 function applyLang(l){
   tr.forEach(t=>{t.el.innerHTML=t[l];});
-  links.forEach(t=>t.el.setAttribute('href',t[l]));
   root.lang=l;root.dataset.lang=l;document.title=titles[l];
   $('#modalClose').setAttribute('aria-label',l==='hr'?'Zatvori':'Close');
+  $('#motion').setAttribute('aria-label',l==='hr'?'Pauziraj pokretne isječke':'Pause moving clips');
   mb.setAttribute('aria-label',l==='hr'?'Izbornik':'Menu');
   $$('.lang button').forEach(b=>{const on=b.dataset.l===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
   $('#page').inert=false;
 }
-function chooseLang(l){try{localStorage.setItem('dinoedits_lang',l);}catch(e){}applyLang(l);}
+function chooseLang(l){try{localStorage.setItem('dinoedits_lang',l);}catch(e){}
+  if(!root.dataset.lang){ // first visit: the page behind comes into focus
+    const g=$('#langGate');root.classList.add('picked');
+    if(!calm){g.classList.add('leaving');setTimeout(()=>g.classList.remove('leaving'),650);}
+  }
+  applyLang(l);
+}
 $$('button[data-l]').forEach(b=>b.addEventListener('click',()=>chooseLang(b.dataset.l)));
 if(root.dataset.lang)applyLang(root.dataset.lang);
 else{
