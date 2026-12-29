@@ -349,13 +349,13 @@ footer.wrap{padding-top:var(--space);padding-bottom:36px}
   </div>
 </div>
 
-<!-- ============ SHOWREEL ============ YouTube loads only after a click. Change data-yt and clips/showreel.mp4 to swap it. -->
+<!-- ============ SHOWREEL ============ YouTube loads only after a click. English: data-yt, clips/showreel.mp4, thumbs/showreel.webp. Croatian: data-yt-hr, and the same files ending in -hr. -->
 <div class="zoom" id="reel">
   <div class="zoom-pin">
     <h2 class="zoom-h">Showreel.</h2>
-    <div class="reel" id="showreel" data-yt="DKD_qQZaQEk">
+    <div class="reel" id="showreel" data-yt="k_lefqmNv8M" data-yt-hr="Lrj82RCveeE">
       <button type="button"><video class="amb" src="clips/showreel.mp4" poster="thumbs/showreel.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="cue" data-hr="Pusti showreel sa zvukom">Play the showreel with sound</span></button>
-      <noscript><iframe src="https://www.youtube-nocookie.com/embed/DKD_qQZaQEk" title="dinoedits showreel" allowfullscreen></iframe></noscript>
+      <noscript><iframe src="https://www.youtube-nocookie.com/embed/k_lefqmNv8M" title="dinoedits showreel" allowfullscreen></iframe></noscript>
     </div>
   </div>
 </div>
@@ -639,11 +639,18 @@ function player(id,title,extra=''){
   f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
   return f;
 }
-const reel=$('#showreel');
-reel.querySelector('button').addEventListener('click',()=>{
-  ambIO.unobserve(reel.querySelector('video'));seen.delete(reel.querySelector('video'));
-  const f=player(reel.dataset.yt,'dinoedits showreel');reel.replaceChildren(f);f.focus();
+const reel=$('#showreel'),reelBtn=reel.querySelector('button'),reelClip=reelBtn.querySelector('video');
+reelBtn.addEventListener('click',()=>{
+  ambIO.unobserve(reelClip);seen.delete(reelClip);
+  const f=player(root.lang==='hr'?reel.dataset.ytHr:reel.dataset.yt,'dinoedits showreel');reel.replaceChildren(f);f.focus();
 });
+function reelLang(l){ // each language has its own showreel; switching while one plays brings the button back
+  const n=l==='hr'?'showreel-hr':'showreel';
+  if(reelClip.getAttribute('src')===`clips/${n}.mp4`)return;
+  reelClip.poster=`thumbs/${n}.webp`;reelClip.src=`clips/${n}.mp4`;
+  if(!reelBtn.isConnected){reel.replaceChildren(reelBtn);ambIO.observe(reelClip);}
+  else if(seen.has(reelClip)&&!paused)go(reelClip);
+}
 
 const modal=$('#modal'),box=$('#player');
 [...works,...$$('.hero-clip'),...$$('.duo .link')].forEach(a=>a.addEventListener('click',e=>{
@@ -695,7 +702,7 @@ function applyLang(l){
   $('#motion').setAttribute('aria-label',l==='hr'?'Pauziraj pokretne isječke':'Pause moving clips');
   mb.setAttribute('aria-label',l==='hr'?'Izbornik':'Menu');
   $$('.lang button').forEach(b=>{const on=b.dataset.l===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
-  $('#page').inert=false;
+  reelLang(l);$('#page').inert=false;
 }
 function chooseLang(l){try{localStorage.setItem('dinoedits_lang',l);}catch(e){}
   if(!root.dataset.lang){ // first visit: the page behind comes into focus
